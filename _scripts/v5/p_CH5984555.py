@@ -6,7 +6,7 @@ def howto(items):
     for k,t in enumerate(items):
         im,d=canvas(130,GRAY); d.rounded_rectangle([40,0,W-40,112],24,fill=WHITE)
         d.rounded_rectangle([66,34,196,78],22,fill=ACC); ct(d,41,f'STEP {k+1}',F('Bold',24),WHITE,66,130)
-        d.text((222,36),t,font=F('SemiBold',30),fill=INK); out.append(im)
+        d.text((222,34),t,font=F('SemiBold',34),fill=INK); out.append(im)
     out.append(gap(50,GRAY)); return stack(out,GRAY)
 secs=[
  hero(S,'WINTER DRAFT STOPPER','문틈 찬바람,\n투명 5중날로\n겹겹이 막아요','5겹 날개가 문 아래 틈을 여러 번 막아 주는 투명 문풍지. 6.5m x 2롤 구성이에요.',('m0',0,0.035,1,0.83)),
