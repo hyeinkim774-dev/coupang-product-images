@@ -1,0 +1,53 @@
+import sys,os,glob,json; sys.path.insert(0,'/tmp/v5'); sys.path.insert(0,'/tmp/w')
+from v5 import *
+from v4 import F,fit,stack,W,WHITE,GRAY,canvas
+from PIL import Image
+class S2:
+    def __init__(s,code,skip=()):
+        ims=[Image.open(f).convert('RGB') for f in sorted(glob.glob(f'/tmp/b2/src/{code}/d*.jpg')) if os.path.basename(f)[:3] not in skip]
+        ims=[fit(i,W) for i in ims if i.height>5]
+        H=sum(i.height for i in ims); s.full=Image.new('RGB',(W,H),'white'); y=0
+        for i in ims: s.full.paste(i,(0,y)); y+=i.height
+        s.m=[Image.open(f'/tmp/b2/src/{code}/main.jpg').convert('RGB')]
+    def get(s,c):
+        src,*box=c
+        im=s.full if src=='f' else s.m[0]
+        if not box: return im
+        c=im.crop(box)
+        if c.height>c.width*1.05:
+            sq=Image.new('RGB',(c.height,c.height),'white'); sq.paste(c,((c.height-c.width)//2,0)); return sq
+        return c
+f=lambda a,b,x0=0,x1=860:('f',x0,a,x1,b)
+M=('m0',)
+def gallery_full(S):
+    return stack([head('DETAIL','상품 상세 이미지','공급사 제공 원본 이미지예요',WHITE),S.full,gap(40,WHITE)],WHITE)
+def spec2(rows,note):
+    out=[head('SIZE & INFO','사이즈 · 상품 정보','',WHITE)]
+    im,d=canvas(len(rows)*82+20,WHITE); y=0
+    from v4 import LINE,SUB,INK
+    for k,v in rows:
+        d.line([(40,y),(W-40,y)],fill=LINE,width=2); d.text((60,y+22),k,font=F('Medium',30),fill=SUB); d.text((290,y+20),v,font=F('SemiBold',32),fill=INK); y+=82
+    d.line([(40,y),(W-40,y)],fill=LINE,width=2); out.append(im)
+    if note: n,dd=canvas(76,WHITE); ct(dd,14,note,F('Regular',28),SUB); out.append(n)
+    out.append(gap(40,WHITE)); return stack(out,WHITE)
+def SHIP(courier,cut): return [('택배사',courier),('주문 마감',cut),('출고','1~2일 이내 출고'),('배송비','무료 (제주·도서산간 추가)')]
+NOTE_STD=['모니터에 따라 실제 색상과 다르게 보일 수 있어요.','사용했거나 포장이 훼손된 제품은 교환·반품이 어려워요.']
+def build(code,c):
+    S=S2(code,c.get('skip',()))
+    secs=[hero(S,M,c['eng'],c['title'],c['sub']),glance(c['glance']),why(c['why']),recommend(c['rec'])]
+    if c.get('colors'): secs.append(colors(S,c['colors']))
+    secs+= [gallery_full(S),spec2(c['spec'],'※ 측정 방법에 따라 약간의 오차가 있을 수 있어요.'),ship(SHIP(*c.get('ship',('롯데택배','오전 11시')))),notice(c.get('notice',[])+NOTE_STD)]
+    full=stack(secs)
+    if full.height%860: 
+        pad=Image.new('RGB',(W,full.height+(860-full.height%860)),WHITE); pad.paste(full,(0,0)); full=pad
+    od=f'/tmp/b2/out/{code}'; os.makedirs(od,exist_ok=True)
+    for x in glob.glob(od+'/*'): os.remove(x)
+    full.save(f'/tmp/b2/{code}_page.jpg',quality=85)
+    n=0
+    for y in range(0,full.height,860):
+        n+=1; full.crop((0,y,860,y+860)).save(f'{od}/{n:02d}.jpg',quality=90)
+    return n
+if __name__=='__main__':
+    from cfg import CFG
+    for code in (sys.argv[1:] or CFG):
+        print(code,build(code,CFG[code]))
