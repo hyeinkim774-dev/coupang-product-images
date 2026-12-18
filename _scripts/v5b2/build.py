@@ -50,10 +50,16 @@ def spec2(rows,note):
     out.append(gap(40,WHITE)); return stack(out,WHITE)
 def SHIP(courier,cut): return [('택배사',courier),('주문 마감',cut),('출고','1~2일 이내 출고'),('배송비','무료 (제주·도서산간 추가)')]
 NOTE_STD=['모니터에 따라 실제 색상과 다르게 보일 수 있어요.','사용했거나 포장이 훼손된 제품은 교환·반품이 어려워요.']
+TOPK={'설치','구성','용도','형태','방식','조립','칸 구성','단수','거치','후크'}
+SIZEK={'크기','사이즈','규격','폭','높이','길이','지름'}
+def gorder(f):
+    # 사용자 지시(12-19): 핵심 정보(설치·구성·용도 등) 위, 크기·무게는 아래
+    r=lambda k:0 if k in TOPK else 3 if k=='무게' else 2 if k in SIZEK else 1
+    return sorted([tuple(x) for x in f],key=lambda x:r(x[0]))
 def build(code,c):
     S=S2(code,c.get('skip',()))
     set_theme(code); H=hero_b if (int(code[2:])//5)%2 else hero
-    secs=[H(S,M,c['eng'],c['title'],c['sub']),glance(c['glance']),why(c['why']),recommend(c['rec'])]
+    secs=[H(S,M,c['eng'],c['title'],c['sub']),glance(gorder(c['glance'])),why(c['why']),recommend(c['rec'])]
     if c.get('colors'): secs.append(colors(S,c['colors']))
     secs+= [gallery_full(S),spec2(c['spec'],'※ 측정 방법에 따라 약간의 오차가 있을 수 있어요.'),ship(SHIP(*c.get('ship',('롯데택배','오전 11시')))),notice(c.get('notice',[])+NOTE_STD)]
     full=stack(secs)
