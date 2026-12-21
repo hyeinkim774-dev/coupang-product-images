@@ -58,11 +58,11 @@ def compare(t,left,right,rows,ACC,ACCL,bg=WHITE):
     lw=200; cw=(W-80-lw)//2; rh=124; top=96
     im,d=canvas(top+len(rows)*rh+70,bg); x1=40+lw; x2=x1+cw
     d.rounded_rectangle([40,0,W-40,top+len(rows)*rh+10],24,fill=GRAY if bg==WHITE else WHITE)
-    d.rounded_rectangle([x2+8,8,W-48,top+len(rows)*rh+2],20,fill=(24,24,24))
-    ct(d,30,left,F('Bold',32 if tw(d,left,F('Bold',32))<cw-20 else 28),SUB,x1,cw); ct(d,30,right,F('ExtraBold',34 if tw(d,right,F('ExtraBold',34))<cw-20 else 28),WHITE,x2,cw)
+    d.rounded_rectangle([x2+8,8,W-48,top+len(rows)*rh+2],20,fill=ACCL,outline=(17,17,17),width=5)
+    ct(d,30,left,F('Bold',32 if tw(d,left,F('Bold',32))<cw-20 else 28),SUB,x1,cw); ct(d,30,right,F('ExtraBold',34 if tw(d,right,F('ExtraBold',34))<cw-20 else 28),ACC,x2,cw)
     for i,(k,a,b) in enumerate(rows):
         y=top+i*rh; d.line([(60,y),(x2,y)],fill=LINE,width=2); ct(d,y+(rh-36)//2,k,F('Medium',30),SUB,40,lw)
-        for col,txt,f,fill in ((x1,a,F('Regular',32),SUB),(x2,b,F('Bold',34),WHITE)):
+        for col,txt,f,fill in ((x1,a,F('Regular',32),SUB),(x2,b,F('Bold',34),INK)):
             ls=lines(txt,f,cw-30); y0=y+(rh-len(ls)*44)//2
             for j,l in enumerate(ls): ct(d,y0+j*44,l,f,fill,col,cw)
     return stack([h,im],bg)
