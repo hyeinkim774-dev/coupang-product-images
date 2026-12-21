@@ -43,8 +43,8 @@ def hero_photo_first(A,he):
     return stack([Image.fromarray(H[yp:]),Image.fromarray(H[:yp])])
 def benefit(ship,ACC):
     c,cut=ship[0],ship[1]; out=ship[2] if len(ship)>2 else '1~2일 이내 출고'
-    items=[('무료배송','제주·도서산간 추가'),(out,f'{cut} 주문 마감'),(c,'택배사')]
-    n=3; cw=(W-80)//n; h=200; im,d=canvas(h+60,WHITE); d.rounded_rectangle([40,0,W-40,h],28,fill=ACC)
+    items=[('무료배송','제주·도서산간 추가'),(out,f'{cut} 주문 마감')]
+    n=len(items); cw=(W-80)//n; h=200; im,d=canvas(h+60,WHITE); d.rounded_rectangle([40,0,W-40,h],28,fill=ACC)
     for k,(a,b) in enumerate(items):
         x=40+k*cw
         if k: d.line([(x,44),(x,h-44)],fill=WHITE,width=2)
