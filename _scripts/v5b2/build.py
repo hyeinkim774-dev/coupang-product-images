@@ -22,7 +22,7 @@ import v5 as _v5
 # 디자인 변화: 큰 틀(v5 섹션 순서)은 그대로, 상품마다 포인트 색과 첫 화면 배치를 돌려 씀
 THEMES=[('네이비',(30,96,140),(232,241,248)),('포레스트',(40,106,82),(230,243,236)),
         ('테라코타',(170,88,56),(250,237,229)),('브론즈',(138,106,52),(246,240,228)),('플럼',(106,66,116),(242,235,245))]
-def theme_of(code): return int(code[2:])%len(THEMES)
+def theme_of(code): return int(code[2:].split("_")[0])%len(THEMES)
 def set_theme(code):
     n,a,l=THEMES[theme_of(code)]; _v5.ACC=a; _v5.ACC_L=l; return n
 def hero_b(S,crop,eng,title,sub):
