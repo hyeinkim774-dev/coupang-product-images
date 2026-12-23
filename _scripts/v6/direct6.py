@@ -17,7 +17,7 @@ def make(code):
     parts.append(v5.recommend(c['rec']))
     if c.get('colors'): parts.append(v5.colors(S,c['colors']))
     parts+= [b5.gallery_full(S),b5.spec2(c['spec'],'※ 측정 방법에 따라 약간의 오차가 있을 수 있어요.')]
-    sh=np.asarray(v5.ship(b5.SHIP(*d['ship'][:2])).convert('RGB'))
+    sh=np.asarray(v5.ship(b5.SHIP(*d['ship'])).convert('RGB'))
     parts.append(b6.box_ship(sh,dict(pill=90,y1=sh.shape[0]),[x.strip() for x in re.split(r', ?(?![^()]*\))',comp)] if comp else None,ACC))
     parts.append(b6.faq(b6.faq_items(d['notice']),ACC))
     full=b6.stack(parts)

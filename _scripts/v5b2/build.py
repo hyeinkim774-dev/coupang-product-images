@@ -1,4 +1,4 @@
-import sys,os,glob,json; sys.path.insert(0,'/tmp/v5'); sys.path.insert(0,'/tmp/w')
+import re,sys,os,glob,json; sys.path.insert(0,'/tmp/v5'); sys.path.insert(0,'/tmp/w')
 from v5 import *
 from v4 import F,fit,stack,W,WHITE,GRAY,canvas
 from PIL import Image
@@ -22,7 +22,7 @@ import v5 as _v5
 # 디자인 변화: 큰 틀(v5 섹션 순서)은 그대로, 상품마다 포인트 색과 첫 화면 배치를 돌려 씀
 THEMES=[('네이비',(30,96,140),(232,241,248)),('포레스트',(40,106,82),(230,243,236)),
         ('테라코타',(170,88,56),(250,237,229)),('브론즈',(138,106,52),(246,240,228)),('플럼',(106,66,116),(242,235,245))]
-def theme_of(code): return int(code[2:])%len(THEMES)
+def theme_of(code): return int(re.sub(r'\D','',code))%len(THEMES)
 def set_theme(code):
     n,a,l=THEMES[theme_of(code)]; _v5.ACC=a; _v5.ACC_L=l; return n
 def hero_b(S,crop,eng,title,sub):
@@ -48,7 +48,7 @@ def spec2(rows,note):
     d.line([(40,y),(W-40,y)],fill=LINE,width=2); out.append(im)
     if note: n,dd=canvas(76,WHITE); ct(dd,14,note,F('Regular',28),SUB); out.append(n)
     out.append(gap(40,WHITE)); return stack(out,WHITE)
-def SHIP(courier,cut): return [('택배사',courier),('주문 마감',cut),('출고','1~2일 이내 출고'),('배송비','무료 (제주·도서산간 추가)')]
+def SHIP(courier,cut,out='1~2일 이내 출고'): return ([('택배사',courier),('주문 마감',cut)] if cut else [('배송 방법',courier)])+[('출고',out),('배송비','무료 (제주·도서산간 추가)')]
 NOTE_STD=['모니터에 따라 실제 색상과 다르게 보일 수 있어요.','사용했거나 포장이 훼손된 제품은 교환·반품이 어려워요.']
 TOPK={'설치','구성','용도','형태','방식','조립','칸 구성','단수','거치','후크'}
 SIZEK={'크기','사이즈','규격','폭','높이','길이','지름'}
