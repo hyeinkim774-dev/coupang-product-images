@@ -1,0 +1,1455 @@
+{
+"DG70756990": {
+"name": "컴우드 비치 듀얼 무선 가습기 480ml 미니 탁상용 차량용 CWH-W2000",
+"brand": "컴우드",
+"man": "컴우드",
+"item": {
+"itemName": "화이트 CWH-W2000",
+"originalPrice": 21900,
+"salePrice": 21900,
+"externalVendorSku": "DG70756990",
+"modelNo": "CWH-W2000",
+"images": [
+{
+"imageOrder": 0,
+"imageType": "REPRESENTATION",
+"vendorPath": "vendor_inventory/8c8d/0c7deb7f2f26dc1d44f3643008dd267d2025aa8a371d6771027eeb923b05.jpg"
+}
+],
+"contents": [
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/e613/e2de9972952285af996e53a76723e158c9a131695fbaeb422240261730e9.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/1c0d/776f68f4b5b354aca48d5aeffcc0ba10b8dd81aa93b6904f3f23a6db46ca.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/93fd/2c746f944942d4afdc2251009ab1de913b4a842f4cb9475e0b7290a75953.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c712/41aee90d106c8fee8d534ebf561bfcf7c6b4611eced2d3fb73b121823599.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/3e2d/9904c9ad9400608b81f3ec56ccd4ade540fd585e1aa7afefaa2c2dccef5d.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/4c75/37e02161ee7dbf1344d5af70545c610c2b5f0ffd61234cd9bc246c281bfa.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c72b/9fdfe2533c50309179e4f19fd07e73443d520809fd6ffb89ab024b6a67e5.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/6af7/05786189704487a136096f4f6e413d7dc83c6d4950c4bd00cad083b27093.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0abf/930edbbe882c0883226ae59f1e98b3d9f199367db07d5b5698b45995b227.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/a911/2dd9aac6b6eb9303b41ab800722ace62a2921c3a3f600a832e423e0132de.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/e30c/c3e406f04c36639dad8af6021f48e782731a45bc13e6b6a335e2b1ea826c.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d96c/316b868c36b5fc97beb10ddb8ea283c82cd7173ca392daeb894f53224fca.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c2e6/a959470f55430dc21ec114168e78bd18b1ac47f07ba61cc7256df779fef6.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/a4e3/5d1dc329d388c35e5cc1ab8b5211946a42240d2eaabb64cd1ead220c15bf.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/e3a1/8a9d852dbaa4088738bad00d232549778ab70dd94411eff34067b89f176c.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/3a9d/db6a40836b645cee63c8bb9d1d292c4177e7f8483211e335dcf0b8c1e0d9.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/e481/a4c0df8907c89f45e349d5d91c5c3292a58a314aa271f26bcb8cba304140.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/588b/18ddf9581586cf256aefc0189fcf62d711be979c1c195ba95e4e1c5671bd.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0574/3e8bfe74fa5e642f7f144c11e594ab76f62ee26c593b925174cb390abc44.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/00fc/49c3c2bfcb8879443ee836a2447071a01c8f2a337ec2c6536cba55dbb080.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/32d3/a175bcb060175f1267aa03a7c071b95b3617af0e3bcf937fd317ffc52424.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/43e0/7c7157915c10b874c8547c29590e76b0f626149af449f9e8b43ecd9692f4.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/9b61/3126e98dd19c40ddbb8afdf87df6a202f1939b5d3d2f53139a7cdeb5c585.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/6bcf/28a11288ea9d7bde326abece7f44adfca87aa12e3afa3746ed115ba10ee6.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/6a84/0d850a54111af1d890aac4b8470f086218057ffc4a1d81628613b98ac29c.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0d66/aa1599a3082cc3afce8de09314fe436040b240bf4c21efeb75c3e3f03040.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/8312/8995deca62a04fe43d572edd9ed97aac4bd039f3586838618e53e62ace36.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/8639/fb3188b57fea26e8e3f93ea1e7858b5803702f30065deecd10397db242d3.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d3b9/2ae5c1254f5337e0df3d6b88c3267c87da56256f01637702e12136db52f4.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "TEXT",
+"contentDetails": [
+{
+"content": "<p>상품 정보: 컴우드 비치 듀얼 무선 가습기 CWH-W2000 / 용량 480ml / 크기 80 x 80 x 150mm / 무게 108g / 정격 5V 1A / 배터리 3.7V 2000mAh / 재질 ABS / 색상 화이트 / KC R-R-YHY-CAPSULE / 제조국 중국</p>",
+"detailType": "TEXT"
+}
+]
+}
+],
+"attributes": [
+{
+"attributeTypeName": "모델명/품번",
+"attributeValueName": "CWH-W2000"
+},
+{
+"attributeTypeName": "색상",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "분무구",
+"attributeValueName": "2개"
+},
+{
+"attributeTypeName": "가습기 미스트 유형",
+"attributeValueName": "듀얼 미스트"
+},
+{
+"attributeTypeName": "USB전원 기능",
+"attributeValueName": "USB전원 있음"
+},
+{
+"attributeTypeName": "작동방식",
+"attributeValueName": "버튼식"
+},
+{
+"attributeTypeName": "가습기 조명 여부",
+"attributeValueName": "무드등"
+},
+{
+"attributeTypeName": "가전 색상계열",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "용량",
+"attributeValueName": "480ml"
+}
+],
+"searchTags": [
+"겨울가전",
+"계절가전",
+"데스크소품",
+"사무실소품",
+"원룸가전",
+"자취방꾸미기",
+"집들이선물",
+"생일선물",
+"침실조명",
+"협탁소품",
+"동료선물",
+"책상꾸미기",
+"선없는가전",
+"C타입충전",
+"저소음가전",
+"화이트소품",
+"차안소품",
+"캠핑소품",
+"취침등",
+"두개분무구"
+],
+"certifications": [
+{
+"certificationType": "COMMUNICATION_EQUIPMENT",
+"certificationCode": "R-R-YHY-CAPSULE"
+}
+],
+"notices": [
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품명 및 모델명",
+"content": "VICI(비치) 듀얼무선가습기 / CWH-W2000"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "KC 인증정보",
+"content": "적합등록 R-R-YHY-CAPSULE, 안전인증 YU10903-18001A"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "정격전압, 소비전력",
+"content": "5V, 1A"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "에너지소비효율등급",
+"content": "해당없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "출시년월",
+"content": "상세페이지 참조 (KC 적합등록 2021년 9월)"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조자(수입자)",
+"content": "컴우드(COMWOOD)"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조국",
+"content": "중국"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "크기,용량,형태",
+"content": "80 x 80 x 150mm, 480ml, 108g, 탁상형"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "추가설치비용",
+"content": "없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품질보증기준",
+"content": "제품 이상 시 공정거래위원회 고시 소비자분쟁해결기준에 의거 보상합니다."
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "A/S 책임자와 전화번호",
+"content": null
+}
+]
+}
+},
+"CH4816192": {
+"name": "지니큐 듀얼 무선 미니 가습기 300ml 탁상용 사무실 LED 무드등 ZQ-HM300D",
+"brand": "지니큐",
+"man": "(주)서진네트웍스",
+"item": {
+"itemName": "화이트 ZQ-HM300D",
+"originalPrice": 22900,
+"salePrice": 22900,
+"externalVendorSku": "CH4816192",
+"modelNo": "ZQ-HM300D",
+"images": [
+{
+"imageOrder": 0,
+"imageType": "REPRESENTATION",
+"vendorPath": "vendor_inventory/72d8/760b35efd501adcbea964581cbb9d370cb865d1aab4e3eced55c981b1d0b.jpg"
+},
+{
+"imageOrder": 1,
+"imageType": "DETAIL",
+"vendorPath": "vendor_inventory/5db3/3438db6bf15cd208b9e12ef5db5fd7fa9663fda65ea3ed56c6180f06b5f7.jpg"
+},
+{
+"imageOrder": 2,
+"imageType": "DETAIL",
+"vendorPath": "vendor_inventory/fae5/9df58ead310fd11caa60fc0fcb302458df3fc8ba331d0a269c7fe3c3dc51.jpg"
+},
+{
+"imageOrder": 3,
+"imageType": "DETAIL",
+"vendorPath": "vendor_inventory/de77/9f31d5ba491eee8928a09fa3f558a4c718f4d24a491ac04aa5b97ae90628.jpg"
+}
+],
+"contents": [
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2348/41373f91eee2e2053b29dec6707b5c6315e2f111abf63f2034aa324d9043.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c7cc/dc8c3d290b20b26e15e3080c3aafc326bf07ddc36d5987066506ab6b739f.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d6f2/1125fa9f8a1a2b36d3565ffbef6b4a5df901625510fdb1735603bfa01f79.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2c05/9b0802d74690ac93365cce19d81692d26845835722b967e2ca30c28cfe2d.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/171e/c9da9e1c2459ef7649cd132a0bc3c7b1ca3c22b35d734ba4c122b2675ae8.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d20d/3f69311fe5d2b4391e2fc640fe92a4f32dc7ab71478023363701f2ce9c64.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2714/7a56217730e562737b1578d2ccdfa22cb862e302d120ec5384f59fe17985.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/3c64/66f26e03921534a49583c3db7ca27b47404f4e4e7aecbd2fd6560dda1e79.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/8862/f3eace5141d4a0b3534e4353eec1caa955326c1098f318543c5b7ae32a37.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/8745/2b8de36edd3ce4276960f916fe1e0376772fa191f2bc6e6f901384b329bc.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/4f44/17d616348213d80b1efed98f609d84525ca4499a6b0a465ce5c72c889848.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2a12/15cd5ab7b36fec718f6eb7fd208feba001b714bd3434e7aac91fc221f481.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/10ce/6b036a5305d5d6bf72d059bafc23ca3fbc00b2f1a6a8b72d34a69062e566.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5435/6069aab43e5ca92b84a18756d62647113870f40d0a599b0aabfeac76d51e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5e2e/6903e5d70422e2385752013e8f10dde9c00b5dcec662d260cc3e6fedc2fd.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2fa1/a86444076ad1e68213734a2b957e0dd3c2a8cd7651324806c70f7ddd72ad.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/294b/ffbee590d363f5bcb29b04ed1c7e7e7a616a835ffdea2304327ccabb11db.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/72a3/5449a5e0745769ade18c5943fde27af13d39d1095bb8e1135f28d4f6ae23.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/6f7a/94247f5c35d62fd68207df4f0a9b9e5c1cf324ff9ea9787bee93a10f3b2b.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/86e7/cccca2914befaa835295a549acc6bbc2d70803ee020f6860521265d97d89.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5788/b3f0e89c2057cab5a827c1eb02c54ea60df45e7ed7638db5cb1ade8e6cd1.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/f986/6c2b2274c0541a62a57dcf90cbe000be330ec72598cb6713f0594a92cacd.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/587c/f245075907625bceebe33d296e9c872cfc7d0cb16a8605349fbe1c64b16e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0609/6b014606331f79e5d2aba7d753128a1cb485c64b78384d5daca450d2f98c.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/f6c6/97a646cb6db9a2ed4fd0582683d39b27b1627ebcb7eb2fb0e84159a54630.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/df9c/f6c54c7858fea96adfffa83f9fa07ea6a4032382f8f3337d91947459e382.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c396/5ef032cdd6bfa1b28f7a81c9fd78c20c5ea65cb3fb06835f3163adc8d265.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/352a/fb8689e5da3f2b35ec9675cb5a156d5680d104ebf812ee04a72db9e45876.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/6bb2/3684a972822696ec7d22e7ddedd707c9d535e307128007cedfeeb0bca58e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/1ee5/60c0a03ea0fcb67378a1541996715ed81510628459637e0bb2d2cc55eb7b.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/808a/7d4bdb7132b5374d2099b324cd7154374c169dd8156b2fe7a1ceb3f88f07.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "TEXT",
+"contentDetails": [
+{
+"content": "<p>상품 정보: 지니큐 듀얼 무선 가습기 ZQ-HM300D / 용량 300ml / 크기 77 x 171mm / 무게 210g / 정격 DC 5V 1A / 배터리 1200mAh / 재질 ABS, PC / KC R-R-Sjn-UPE073 / 구성 본체, 필터, C타입 충전 케이블, 설명서 / 제조국 중국</p>",
+"detailType": "TEXT"
+}
+]
+}
+],
+"attributes": [
+{
+"attributeTypeName": "모델명/품번",
+"attributeValueName": "ZQ-HM300D"
+},
+{
+"attributeTypeName": "색상",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "분무구",
+"attributeValueName": "2개"
+},
+{
+"attributeTypeName": "가습기 미스트 유형",
+"attributeValueName": "듀얼 미스트"
+},
+{
+"attributeTypeName": "USB전원 기능",
+"attributeValueName": "USB전원 있음"
+},
+{
+"attributeTypeName": "작동방식",
+"attributeValueName": "버튼식"
+},
+{
+"attributeTypeName": "가습기 조명 여부",
+"attributeValueName": "무드등"
+},
+{
+"attributeTypeName": "가전 색상계열",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "용량",
+"attributeValueName": "300ml"
+},
+{
+"attributeTypeName": "가습기 방식",
+"attributeValueName": "초음파"
+},
+{
+"attributeTypeName": "가전제품 자동전원차단 기능",
+"attributeValueName": "자동 전원 끄기 사용 가능 (Auto Power Off Available)"
+},
+{
+"attributeTypeName": "분무량조절",
+"attributeValueName": "조절 가능"
+}
+],
+"searchTags": [
+"겨울가전",
+"계절가전",
+"데스크소품",
+"사무실소품",
+"원룸가전",
+"자취방꾸미기",
+"집들이선물",
+"생일선물",
+"침실조명",
+"협탁소품",
+"동료선물",
+"책상꾸미기",
+"선없는가전",
+"C타입충전",
+"저소음가전",
+"화이트소품",
+"차안소품",
+"은은한조명",
+"밝기조절조명",
+"초음파분무"
+],
+"certifications": [
+{
+"certificationType": "COMMUNICATION_EQUIPMENT",
+"certificationCode": "R-R-Sjn-UPE073"
+}
+],
+"notices": [
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품명 및 모델명",
+"content": "무선 듀얼 미니 가습기 / ZQ-HM300D"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "KC 인증정보",
+"content": "적합성평가 R-R-Sjn-UPE073, 전기안전인증 XU101423-18002B"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "정격전압, 소비전력",
+"content": "DC 5V 1A, 최대 3W~5W"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "에너지소비효율등급",
+"content": "해당없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "출시년월",
+"content": "2023년 8월"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조자(수입자)",
+"content": "(주)서진네트웍스"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조국",
+"content": "중국"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "크기,용량,형태",
+"content": "77 x 171mm, 300ml, 210g, 탁상형"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "추가설치비용",
+"content": "없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품질보증기준",
+"content": "1년"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "A/S 책임자와 전화번호",
+"content": "(주)서진네트웍스 1588-2713"
+}
+]
+}
+},
+"OCWAA74B5": {
+"name": "루아즈 휴대용 무선 듀얼 가습기 400ml USB 미니 탁상용 차량용 LED 무드등",
+"brand": "루아즈",
+"man": "루아즈",
+"item": {
+"itemName": "화이트",
+"originalPrice": 28900,
+"salePrice": 28900,
+"externalVendorSku": "OCWAA74B5",
+"modelNo": "OCWAA74B5",
+"images": [
+{
+"imageOrder": 0,
+"imageType": "REPRESENTATION",
+"vendorPath": "vendor_inventory/ed18/8c638a4cec2de70c9b01ed8f400e7fa5cc62cd566a4914fa91bbddee4cd9.jpg"
+},
+{
+"imageOrder": 1,
+"imageType": "DETAIL",
+"vendorPath": "vendor_inventory/a9c7/41ee26c6e9841d618aabb72ae6f031a9a99b1fce91f347ba1c7112fd4503.jpg"
+}
+],
+"contents": [
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/955c/c65bd4a64fdd743149d7f9f80307727e4815d1da1bfce8d9263f692a5b00.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d511/9728f7f010b5f48a7223b400290c586aff0b437da84f22df33139d0201ac.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0210/96cacf6408d5c0716884f68491e91baff3d70f6e2b6d89dc78853b246e79.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5508/1dbe6b9ab9e8c222ab8d3ba5627d88a7bcd50f86ffdd9b92341c1f7f1c1e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/9789/452e361b0bc32ae5369088fea896a2273506837e25e0fc752442db3fda2c.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/1164/61974f033fae0c2f323502340e9e93b33ea16137a22d2b62065e9a720b8f.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/13ca/32b60e61e2f75720ec111b926aec3af5f149e19d24b0764ebf2e219b02e8.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/7855/05e5840ba741c6d67f2bc6605940ceb23451e0d8866fc845b44019c3d4ae.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/c607/170449b26e3af4b590f86ae9b6fde7de4de30452e4418ff39d5fb6ea5e80.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/29b6/65faaa502c26472bcedccbea001b10b22ec87ac55dbe81a4674c8928a3e1.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/b9e4/1e0224056392aab7bd2dc24d4725483b8dd5d29533889ad65ca8233094b8.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/830f/7e383dd2d3e492dd3bbcdecd29245b6dd4dee97577f6b38670d61d6b780e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/4ca0/29214f4b247f24be7d0cb1169766cca2e62c34308b311a016aad75e4619e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/ca7f/dca0f1f6a2ba46ed127d5d23e257cda8de6e66654c28bfdc2fd2b5ad2262.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/bcf5/b59afb645257cfcfd374dfc1ab5e6fc5a0eb8546d0966dac6e7d6347e7af.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/9aed/b2a0ff3360726406f2ca7f6d1436dfe4d99d2f779b70285d1206763df16e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/f5e1/4dd6b1e9b86d7d07267fa7af57fdd55f683e5d28143444d86870100a8e0d.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/550c/0a00991372e61da3475cbba79213e17571405292072d50beaba27f12354f.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0aff/e9f69b5ab0012aa8d9774bb53a6315e5fbeda9e6f850fb280118429f67a1.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/d330/f2b8b73d6fdc40acb11cfabd7c94d11e3e7f38c85c072fb28050c2124773.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/7963/75dc8cd40bf29fb89363301bb0e11b7168370f480b9ee9f4e878e843e425.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/807e/6000cfc91f9f7b6cf857b17211d59fd3c177cf7ceca981bcb0e82312d16b.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/916f/70d51958d21843cc217bef120f49daab70fc1a638919ccb88981d25c6254.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/1ba2/039b90162025e36bf113047281b47eff5b656050a2cd952718cee5ab10bd.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/990c/54c62434aa90e9007209c4886e552c7d0b1d19ae7c0c64da2120e84d7047.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/a76e/43933338062b2de9bb5afac7bfc8e49ec2fde5ed016ff9017e2e792f018e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5806/e7ac526511d906182c0fa0d3071b7faaba0dae762170ec99d40d88582f1e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/bff5/590ae3c61779edd0a0337ef2e7d6e61d4ac0270d1d082dfb48f5a48770f7.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/20b1/9d016b0dc2e022d3241cadf3caa9f8cd4f80b78abc0b2426419284f203fa.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/0c7a/c0b17647ade565c41b5f8941fae8120207c05012421ef3d9364961ab2494.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2aa5/d7070216b4a1571426078ff0da5320e3ba770654d381207f0f86b62f4113.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/e980/9a0b390eb405918ce856da4315c7c488d7c3e15b6e451c3d2f62e3ec06e2.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/b09c/ff7c301025779d86b7f9b0520d9c8e80fe46c2c93ff5a72369ddce5e8751.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/2207/882da5fb9fc1919681e6e8b2de25ebdaab098e14cf1746032fecb2012d53.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/f31d/68cb10705d91a2177d142a8e21980e34a524fcec61c4f110d66c5be8a2aa.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/4421/bf2f61713bc41e497846f1f2d9157ad6aa05787c5e6478db0b5b479f2a4f.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/fc4d/6c3c9cc8af11fb6bb09e3b4f4e0b782250d700f9e98ddce410ee257dfcf0.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/1ae0/7c444035d8d666c9c99ecb542d083306a9a23d0beec754865872bf4ac1a7.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/52b6/1d786dd879da77da5ef51ceae466b9e3bf318387f106e0ef1f6af764bdb6.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/8904/7f54bb0f24c4196cd15d8a6b06e0c34cbc3f50d21051122edd608776fefa.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/707c/974f9e85d8796634fd73f05f072ed138d8aecfd9d490b4fd61a8518148bd.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/5d05/58390fd5a02333f1b39dee5f7be9e6cc8edfe72a97686b10a35b942ad994.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/3865/206144db4e6fbae5c3cbe888c2f92c7ce4008f131ed01ac4a415ce9239bb.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/412c/8cb22a05cd7a3750bc9ee2b1c6eefa4afbf498bb6d2dffe8464c80396599.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/add3/4b99a2be7908d604ee7129255b1da58db2a90ad8a5d761ca780ce795e3aa.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "IMAGE_NO_SPACE",
+"contentDetails": [
+{
+"content": "vendor_inventory/03b9/4ce16c1105ef9f65d9c89c1dc0529154972c64bd84401b029ac27976531e.jpg",
+"detailType": "IMAGE"
+}
+]
+},
+{
+"contentsType": "TEXT",
+"contentDetails": [
+{
+"content": "<p>상품 정보: 루아즈 휴대용 USB 미니 무선 듀얼 가습기 / 색상 화이트 / 용량 400ml / 크기 약 70 x 70 x 150mm / 무게 약 225g / 정격 5V 1A / 배터리 1200mAh / 재질 ABS, PC, PP / KC R-R-DLn-DUAL048 / 구성 본체, C타입 케이블, 설명서 / 제조국 중국</p>",
+"detailType": "TEXT"
+}
+]
+}
+],
+"attributes": [
+{
+"attributeTypeName": "모델명/품번",
+"attributeValueName": "OCWAA74B5"
+},
+{
+"attributeTypeName": "색상",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "분무구",
+"attributeValueName": "2개"
+},
+{
+"attributeTypeName": "가습기 미스트 유형",
+"attributeValueName": "듀얼 미스트"
+},
+{
+"attributeTypeName": "USB전원 기능",
+"attributeValueName": "USB전원 있음"
+},
+{
+"attributeTypeName": "작동방식",
+"attributeValueName": "버튼식"
+},
+{
+"attributeTypeName": "가습기 조명 여부",
+"attributeValueName": "무드등"
+},
+{
+"attributeTypeName": "가전 색상계열",
+"attributeValueName": "화이트"
+},
+{
+"attributeTypeName": "용량",
+"attributeValueName": "400ml"
+},
+{
+"attributeTypeName": "가전제품 자동전원차단 기능",
+"attributeValueName": "자동 전원 끄기 사용 가능 (Auto Power Off Available)"
+},
+{
+"attributeTypeName": "출력/소비전력",
+"attributeValueName": "2.5W"
+}
+],
+"searchTags": [
+"겨울가전",
+"계절가전",
+"데스크소품",
+"사무실소품",
+"원룸가전",
+"자취방꾸미기",
+"집들이선물",
+"생일선물",
+"침실조명",
+"협탁소품",
+"동료선물",
+"책상꾸미기",
+"선없는가전",
+"C타입충전",
+"저소음가전",
+"화이트소품",
+"차안소품",
+"은은한조명",
+"캠핑소품",
+"자동꺼짐"
+],
+"certifications": [
+{
+"certificationType": "COMMUNICATION_EQUIPMENT",
+"certificationCode": "R-R-DLn-DUAL048"
+}
+],
+"notices": [
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품명 및 모델명",
+"content": "휴대용 USB 미니 무선 듀얼 가습기 (화이트)"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "KC 인증정보",
+"content": "적합등록 R-R-DLn-DUAL048, 배터리 XU101648-18001A"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "정격전압, 소비전력",
+"content": "5V 1A, 2.5W"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "에너지소비효율등급",
+"content": "해당없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "출시년월",
+"content": "상세페이지 참조 (KC 적합등록 2022년 5월)"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조자(수입자)",
+"content": "루아즈"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "제조국",
+"content": "중국"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "크기,용량,형태",
+"content": "약 70 x 70 x 150mm, 400ml, 약 225g, 탁상형"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "추가설치비용",
+"content": "없음"
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "품질보증기준",
+"content": "제품 이상 시 공정거래위원회 고시 소비자분쟁해결기준에 의거 보상합니다."
+},
+{
+"noticeCategoryName": "가정용 전기제품(냉장고/세탁기/식기세척기/전자레인지 등)",
+"noticeCategoryDetailName": "A/S 책임자와 전화번호",
+"content": null
+}
+]
+}
+}
+}
