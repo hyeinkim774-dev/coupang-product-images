@@ -9,6 +9,7 @@ from data1 import D
 from data2 import COMP,CMP
 SEG=json.load(open('/tmp/seg/seg.json'))
 def faq_q(s):
+    if '전구' in s: return '전구가 들어 있나요?'
     if '색상' in s and ('랜덤' in s or '발송' in s): return '색상을 고를 수 있나요?'
     if '모니터' in s or '조명' in s: return '색상이 사진과 같나요?'
     if '소품' in s: return '사진 속 소품도 함께 오나요?'
