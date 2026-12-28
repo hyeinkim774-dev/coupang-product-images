@@ -21,7 +21,11 @@
   "19.jpg": "vendor_inventory/9c1a/8732ec63b5fa2d2fcf9d96489d65af5a1608e3bf555e50bd89171d8c9e94.jpg",
   "20.jpg": "vendor_inventory/3fd7/08dbfe6efd905140607edaf76d131c596ce5741d1d4b9b5a910d01c4d354.jpg",
   "21.jpg": "vendor_inventory/25aa/8f408ca38207efd8ab317e7cee857b6acc4aa6f2fbe1a9594ef4089ec537.jpg",
-  "main.jpg": "vendor_inventory/475c/93f5bb16b0de13a0c664c0688192de939cec6105a3c1c63d930bff1f25a9.jpg"
+  "main.jpg": "vendor_inventory/475c/93f5bb16b0de13a0c664c0688192de939cec6105a3c1c63d930bff1f25a9.jpg",
+  "x1.jpg": "vendor_inventory/155d/2cdcc0d448258145ddb94d9312bc856e2bdb06a2779257d78cdff9a6ca72.jpg",
+  "x2.jpg": "vendor_inventory/d92e/9de6a8c1d83de1e967d801d067b10427ca2c35866ca681104b9c09b1e688.jpg",
+  "x3.jpg": "vendor_inventory/ed01/18b6aec2012a1bd54337fc4d5cba3dd53d468ab041e18e6e1fd1d1a44647.jpg",
+  "x4.jpg": "vendor_inventory/2e82/a1b862e25e7d24b6b6e21ee763c0ea951a43f96d3a068459e9e974111412.jpg"
  },
  "CH5956274_10": {
   "01.jpg": "vendor_inventory/5ae1/b159fefb0164c04ae6eeb256635228721b75425df43e37399d950f2cc4d3.jpg",
@@ -79,7 +83,9 @@
   "main.jpg": "vendor_inventory/c5f1/6b94739834547ed8a71eccab15ff3ff143c4561eae82c06f7c81b8c0c776.jpg",
   "opt_그레이.jpg": "vendor_inventory/4a0d/ac4f6f32047e2500eb604916fafdc15c9dd2cfc19eb076a49b99def018e7.jpg",
   "opt_블랙.jpg": "vendor_inventory/1af6/dee49f6afe9aab356ec004b2bc10ae36189c0f1c5b11408cb311c86cfcef.jpg",
-  "opt_아이보리.jpg": "vendor_inventory/cef8/a3c0599ed5ac07c2b5af2392afe33f3758ca57bf628561875b3f8b1aa348.jpg"
+  "opt_아이보리.jpg": "vendor_inventory/cef8/a3c0599ed5ac07c2b5af2392afe33f3758ca57bf628561875b3f8b1aa348.jpg",
+  "x1.jpg": "vendor_inventory/7ecf/4be3eee501b0d9749ea4e180f2b4c4cd4b0af4c864e7b2274efb294ad9e3.jpg",
+  "x2.jpg": "vendor_inventory/c337/20719c43c79a9f2fb29c11d0ce02adc62ca41f26d0b7cdf653547d000930.jpg"
  },
  "CH6059489": {
   "01.jpg": "vendor_inventory/70f2/e672a96e1c7bd710a2a174314655410b97251ea8725ae8e71e566fc3d53e.jpg",
@@ -103,7 +109,11 @@
   "19.jpg": "vendor_inventory/dba8/9e053fe90d2172d27366ef8f1ce00db4f6b7e975057ac6179783b60dc536.jpg",
   "20.jpg": "vendor_inventory/21cd/83409209331187cd7e75d35c45dd4276d2d898ba019d5dd566cc73f46c29.jpg",
   "21.jpg": "vendor_inventory/9916/03c3044e79dcfa10cd702899f1ada17ac77c30b0ff324eab3eda6c60155c.jpg",
-  "main.jpg": "vendor_inventory/d18b/449cd1aa363976a054d9167d4fea6fe6b6b3483acaa93bffe7405c43e982.jpg"
+  "main.jpg": "vendor_inventory/d18b/449cd1aa363976a054d9167d4fea6fe6b6b3483acaa93bffe7405c43e982.jpg",
+  "x1.jpg": "vendor_inventory/09eb/7d00e6bcb61270fd62a334a8fb9747d5d9474ad49b88cb68e77679dd8764.jpg",
+  "x2.jpg": "vendor_inventory/86f6/b903bf984e9901676939691f7fa29b1b9c9287ed8809022d1388666c4786.jpg",
+  "x3.jpg": "vendor_inventory/987f/8567e42809f467c75e5c56ca9cf5b9b3089519ea9bb12b67e35f58f34eea.jpg",
+  "x4.jpg": "vendor_inventory/5bbb/dc2bae9f4deb4b2211b2eba0f5993abd8e1650e10470d27abbea6311c1ce.jpg"
  },
  "CH6059412": {
   "01.jpg": "vendor_inventory/b214/55f7198443380a57f9003bfe6aa9468d5fe0de00997d00cfe08d34811117.jpg",
@@ -126,7 +136,11 @@
   "18.jpg": "vendor_inventory/9b7d/6bb73ee43061ee100fd6bf1173283172a9cfcc3c049da618dfec7518d5cf.jpg",
   "19.jpg": "vendor_inventory/bc86/291b367f22dc8bbc4798fd1ad42fc164dfcb28e9876d3b16dc0f437acc84.jpg",
   "20.jpg": "vendor_inventory/3616/139223630d6a1972b00ed74c4de7f64eea6413b3d44956c57a4a7701134a.jpg",
-  "main.jpg": "vendor_inventory/5309/8ef13c9a54d18d7d38827fa6952f5bd93691b58af2caa23a244232f2fc9f.jpg"
+  "main.jpg": "vendor_inventory/5309/8ef13c9a54d18d7d38827fa6952f5bd93691b58af2caa23a244232f2fc9f.jpg",
+  "x1.jpg": "vendor_inventory/db17/d863e564c806a14fefd4824960e0ad7ad75e08a49103e5f42eb8e66081f0.jpg",
+  "x2.jpg": "vendor_inventory/f061/1c13ffe21486437f6cb8f639e566ffd7ad3ddb3153b6e37b693168d75a9f.jpg",
+  "x3.jpg": "vendor_inventory/ca8e/2fb3d80e30b0da56fb5a0509b307d857103781860889c22c8e877af6fff5.jpg",
+  "x4.jpg": "vendor_inventory/8445/75e0b6b9f2e52bc200a7e25f6c15a27f041b07101729307ce8c38c53d317.jpg"
  },
  "CH6059428": {
   "01.jpg": "vendor_inventory/9671/472a5fbeb8dbd9da7f8294493fcd51acdfcfe9c7d7855b05fffced05b7f8.jpg",
@@ -154,7 +168,9 @@
   "main.jpg": "vendor_inventory/b174/addd8a649c1bdc03dbca8066eea4ae70ed9c5ab63bcb2bd94f4c15899126.jpg",
   "opt_브라운.jpg": "vendor_inventory/68ec/710dfc71f0210009b0684a6d2a4487f2351f192db5a10c29ef2d70566e93.jpg",
   "opt_블랙.jpg": "vendor_inventory/3f48/4d3ecf96f4c790d1f1c3b6547ce055b5da07bd84ab283faca173d76ceb28.jpg",
-  "opt_화이트.jpg": "vendor_inventory/b91a/f621b2f8357c37fa2c7c4d25ae577f7af35a57f4909fec44399b7a498406.jpg"
+  "opt_화이트.jpg": "vendor_inventory/b91a/f621b2f8357c37fa2c7c4d25ae577f7af35a57f4909fec44399b7a498406.jpg",
+  "x1.jpg": "vendor_inventory/d8ca/4f042c1ef2177249f07362f9956ec6341f7210aea368224e801ae086d35c.jpg",
+  "x2.jpg": "vendor_inventory/9d11/9c11d068e88b517f5e3676e1a16a986c4559e393924dedbce35872636e71.jpg"
  },
  "CH6059384": {
   "01.jpg": "vendor_inventory/70e7/5b846f33a06da604241bcd1edae30cc8b7de16948e49e17e5980004029db.jpg",
@@ -177,6 +193,10 @@
   "18.jpg": "vendor_inventory/1b75/fcbeda59a24ba6400e8baebedcb54824b552c02325a23ed71d2385b67cbb.jpg",
   "19.jpg": "vendor_inventory/277a/fcea39728677229eae48c0c602daaf327b6859242484a39e8e0a37bcfcdd.jpg",
   "20.jpg": "vendor_inventory/046a/b0643f4719d2413e31c63e90926d197e5d910321cd1fad9d0b7f97465c2d.jpg",
-  "main.jpg": "vendor_inventory/8a7a/29751ed7a035c3674727c3f0f094eabaaa41ccccd139ba3c1563b0c283aa.jpg"
+  "main.jpg": "vendor_inventory/8a7a/29751ed7a035c3674727c3f0f094eabaaa41ccccd139ba3c1563b0c283aa.jpg",
+  "x1.jpg": "vendor_inventory/6626/aea6841da823e65bab20fa7e65914520a68c6165862539beb36e6b92c824.jpg",
+  "x2.jpg": "vendor_inventory/502e/3b0f6eca3fbfdb283576fa6818c2c621135691b97eaa59a2f3ca89c034dc.jpg",
+  "x3.jpg": "vendor_inventory/abda/01d7f1ae479bb960dd5c418f1d218794ade44899fa6963c540aca08914b9.jpg",
+  "x4.jpg": "vendor_inventory/b215/abde997f079898c019a8ccb269ac2ffa3d4d7b20f2e127c463d21f542921.jpg"
  }
 }
