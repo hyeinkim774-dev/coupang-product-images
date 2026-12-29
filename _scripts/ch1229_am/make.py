@@ -9,7 +9,7 @@ from cfg import CFG,D,COMP
 direct6.b6.D.update(D); direct6.b6.COMP.update(COMP)
 class S(b5.S2):
     def __init__(s,code,skip=()):
-        i=Image.open(f'/tmp/src/{code}.png').convert('RGB'); s.src=i
+        fx=f'/tmp/src/{code}_fix.png'; i=Image.open(fx if os.path.exists(fx) else f'/tmp/src/{code}.png').convert('RGB'); s.src=i
         s.full=i if i.width==860 else i.resize((860,round(i.height*860/i.width)),Image.LANCZOS)
         s.m=[Image.open(f'/tmp/src/{code}_main').convert('RGB')]
 b5.S2=S

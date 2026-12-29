@@ -1,16 +1,16 @@
 [
  {
   "displayCategoryCode": 64687,
-  "sellerProductName": "주사석 평안고리 키링 복 구름 장식 끈 열쇠고리 가방 참 새해 선물",
+  "sellerProductName": "12간지 띠별 조롱박 엽전 키링 앤틱 열쇠고리 가방 차키 새해 선물",
   "vendorId": "A01556552",
   "saleStartedAt": "2026-12-29T00:00:00",
   "saleEndedAt": "2099-01-01T23:59:59",
-  "displayProductName": "주사석 평안고리 키링 복 구름 장식 끈 열쇠고리 가방 참 새해 선물",
+  "displayProductName": "12간지 띠별 조롱박 엽전 키링 앤틱 열쇠고리 가방 차키 새해 선물",
   "brand": "",
-  "generalProductName": "주사석 평안고리 키링",
+  "generalProductName": "12간지 띠별 조롱박 엽전 키링",
   "productGroup": "",
   "deliveryMethod": "SEQUENCIAL",
-  "deliveryCompanyCode": "CJGLS",
+  "deliveryCompanyCode": "EPOST",
   "deliveryChargeType": "FREE",
   "deliveryCharge": 0,
   "freeShipOverAmount": 0,
@@ -24,14 +24,14 @@
   "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
   "returnAddressDetail": "빛탑 1층",
   "returnCharge": 3000,
-  "outboundShippingPlaceCode": 25890207,
+  "outboundShippingPlaceCode": 23775584,
   "vendorUserId": "",
   "requested": false,
   "items": [
    {
-    "itemName": "복키링",
-    "originalPrice": 6500,
-    "salePrice": 6500,
+    "itemName": "쥐띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -42,50 +42,45 @@
     "parallelImported": "NOT_PARALLEL_IMPORTED",
     "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
     "pccNeeded": false,
-    "externalVendorSku": "CH5747726",
+    "externalVendorSku": "CH6027017",
     "emptyBarcode": true,
     "emptyBarcodeReason": "상품확인불가_바코드없음사유",
     "barcode": "",
-    "modelNo": "CH5747726",
+    "modelNo": "CH6027017",
     "offerCondition": "NEW",
     "offerDescription": "",
     "images": [
      {
       "imageOrder": 0,
       "imageType": "REPRESENTATION",
-      "vendorPath": "vendor_inventory/6b6e/1e1ee1b4182414c1593406ee1c995fd99eec46ecc738c65f949c7601bbf1.jpg"
+      "vendorPath": "vendor_inventory/350d/1ab09f1d1b34f7cad8249612b310473bd8e00f8998183ee7f57eb43a362e.jpg"
      },
      {
       "imageOrder": 1,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/2f10/500942de2cf88e86b224be8a2e96bd5715875178c23645b95dfb49141743.jpg"
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
      },
      {
       "imageOrder": 2,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/4951/1b0c4614b533f1ecb2a56a469dd8ad814db0fb7b14c4bc9be864a84a9bcf.jpg"
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
      },
      {
       "imageOrder": 3,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/a1b6/a06af8d041ea88c3a38b37cece05ca24c7227933aa8bc580505a72ef76fc.jpg"
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
      },
      {
       "imageOrder": 4,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/2048/35cb557443c09f0cdba31fb581309637c21df4cfa52b1ecd84823182d342.jpg"
-     },
-     {
-      "imageOrder": 5,
-      "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/5d22/3d53df4b05bc16e9761e1333c5e909ae2fa4a337c17262cc58d0ecfdacfd.jpg"
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
      }
     ],
     "notices": [
      {
       "noticeCategoryName": "기타 재화",
       "noticeCategoryDetailName": "품명 및 모델명",
-      "content": "주사석 평안고리 키링 / CH5747726"
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
      },
      {
       "noticeCategoryName": "기타 재화",
@@ -100,7 +95,7 @@
      {
       "noticeCategoryName": "기타 재화",
       "noticeCategoryDetailName": "제조자(수입자)",
-      "content": "엠더블유"
+      "content": "럭스링크 협력업체"
      },
      {
       "noticeCategoryName": "기타 재화",
@@ -111,7 +106,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "복"
+      "attributeValueName": "쥐띠"
      },
      {
       "attributeTypeName": "수량",
@@ -123,7 +118,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/a09c/2b93bb81f4fb13c975b7ddf4d754a04de44e118aaa4ad9384ef03e9e6048.jpg",
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -132,7 +127,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/773a/25ea8776a58c4d54738083149ba9102e00a021d2c6c387c8362f75b1e5d7.jpg",
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -141,7 +136,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/a98c/aaa7ba1dd929fcd4660a6c22513a502bf6063bebb7a197c2e6a693ab7cf7.jpg",
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -150,7 +145,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/1a2a/88b29c9e848b57ab71603fe888dc9d2ef138f2996ae17e60ee156ac3b445.jpg",
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -159,7 +154,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e926/c439fdfa272b22e2d283ef72b6e8be3a061ed3675b3b04ce001089d8f75d.jpg",
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -168,7 +163,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/66e7/039195124412e85745d3c18df1cbbc659cb767b495adec2a351547d4bb8a.jpg",
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -177,7 +172,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/fe1f/7cb864f1e3da7516eff28b015a837f838115d8123bb86e6635fbaa546bc7.jpg",
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -186,7 +181,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e583/4baa8071250af16716ac34197e0683d5dac594133b954c5285f3aa5f35b1.jpg",
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -195,7 +190,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/ceb7/bc9a0634ce183ffa5591213220c46b9917c1a5630b67be9396ada5cfd009.jpg",
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -204,7 +199,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/7fe7/d19b595c308505a41d307e5f740b034407a3fd70609235a70e7267e1c9b7.jpg",
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -213,7 +208,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/65bd/c4a82672df78d213be2a2ce8f90105eb5828c4fe4f67bb8e3481026fab52.jpg",
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -222,7 +217,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/8896/f76ed52f96825f6a2c3855eccd91e38a28f133ec0446a2ceec5e94a2aa6b.jpg",
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -231,7 +226,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/641b/4d4a584f8f80ba151d558874eeaff6aa8fb9b7e75c16c2de6da56a1a0a1b.jpg",
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -240,7 +235,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e54f/81634d7759a885f734cb7a150d3ec7d3ec702f74a8959198768ba92d51a4.jpg",
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -249,7 +244,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/ff0b/0e8eab9fd372d65c1c16d5555664222daf41e1d1e18e59b3b4f38cb3dff5.jpg",
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -258,7 +253,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/d6b6/180cf14d0f1bbedc024e51d82c5f977d480d6246708011d793b16670b1b3.jpg",
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -267,7 +262,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/2555/6466ec90d1d0a5403f97f7c71f550fee23d7f41cb37f0f80a64bb8189634.jpg",
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -276,7 +271,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/3453/6eea9ff3f069e0114fe75c5704e39f64265ba47f16fc69e3442c8d4e0cf4.jpg",
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -285,7 +280,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/5cc3/08d94ce288322859bfdb8f8d1db04ae7bc48fdee3aaff1f0631b309e3f29.jpg",
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -294,7 +289,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/1391/65de6e512137391155b1dfb91f22e0b21372cc596ba076dbd8d3b380ea61.jpg",
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -303,25 +298,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/0124/1127e1989e207fcc6723f178fa2ee0faedf0e83859f488a0b78535e73fca.jpg",
-        "detailType": "IMAGE"
-       }
-      ]
-     },
-     {
-      "contentsType": "IMAGE_NO_SPACE",
-      "contentDetails": [
-       {
-        "content": "vendor_inventory/4c04/81ddc852de04cf2ddb7678d2fc5fcff53a378cac8c776d0ea85b673fc369.jpg",
-        "detailType": "IMAGE"
-       }
-      ]
-     },
-     {
-      "contentsType": "IMAGE_NO_SPACE",
-      "contentDetails": [
-       {
-        "content": "vendor_inventory/0a95/21f1cf252776831f9605256951a44513deba41d3830ddcf13fa3c9b7e89b.jpg",
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -330,7 +307,7 @@
       "contentsType": "TEXT",
       "contentDetails": [
        {
-        "content": "상품 정보 구성: 키링 1개(선택한 모양) 소재: 주사석 색상: 붉은색 제조국: 중국",
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
         "detailType": "TEXT"
        }
       ]
@@ -343,32 +320,32 @@
      }
     ],
     "searchTags": [
-     "경면주사키링",
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
      "행운키링",
      "자동차키링",
+     "차량용소품",
+     "룸미러장식",
      "가방고리",
-     "가방장식",
-     "휴대폰줄",
+     "신년선물",
      "부모님선물",
      "개업선물",
      "답례품",
      "외국인선물",
      "액막이소품",
-     "매듭키링",
-     "전통소품",
-     "신년선물",
-     "집들이선물",
-     "친구선물",
+     "동전키링",
+     "금속키링",
      "생일선물",
-     "붉은키링",
-     "원석키링",
+     "가족선물",
      "설날선물"
     ]
    },
    {
-    "itemName": "구름키링",
-    "originalPrice": 6500,
-    "salePrice": 6500,
+    "itemName": "소띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -379,55 +356,45 @@
     "parallelImported": "NOT_PARALLEL_IMPORTED",
     "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
     "pccNeeded": false,
-    "externalVendorSku": "CH5747725",
+    "externalVendorSku": "CH6027017",
     "emptyBarcode": true,
     "emptyBarcodeReason": "상품확인불가_바코드없음사유",
     "barcode": "",
-    "modelNo": "CH5747725",
+    "modelNo": "CH6027017",
     "offerCondition": "NEW",
     "offerDescription": "",
     "images": [
      {
       "imageOrder": 0,
       "imageType": "REPRESENTATION",
-      "vendorPath": "vendor_inventory/39e4/e1e1a726513b75832f860c4cb17af63543fe5f1616943326643a54808543.jpg"
+      "vendorPath": "vendor_inventory/7fdf/e80cfe181e36dcb56bab0cab737de02258bed20a101582f3f9848ef56e3c.jpg"
      },
      {
       "imageOrder": 1,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/6b6e/1e1ee1b4182414c1593406ee1c995fd99eec46ecc738c65f949c7601bbf1.jpg"
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
      },
      {
       "imageOrder": 2,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/2f10/500942de2cf88e86b224be8a2e96bd5715875178c23645b95dfb49141743.jpg"
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
      },
      {
       "imageOrder": 3,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/4951/1b0c4614b533f1ecb2a56a469dd8ad814db0fb7b14c4bc9be864a84a9bcf.jpg"
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
      },
      {
       "imageOrder": 4,
       "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/a1b6/a06af8d041ea88c3a38b37cece05ca24c7227933aa8bc580505a72ef76fc.jpg"
-     },
-     {
-      "imageOrder": 5,
-      "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/2048/35cb557443c09f0cdba31fb581309637c21df4cfa52b1ecd84823182d342.jpg"
-     },
-     {
-      "imageOrder": 6,
-      "imageType": "DETAIL",
-      "vendorPath": "vendor_inventory/5d22/3d53df4b05bc16e9761e1333c5e909ae2fa4a337c17262cc58d0ecfdacfd.jpg"
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
      }
     ],
     "notices": [
      {
       "noticeCategoryName": "기타 재화",
       "noticeCategoryDetailName": "품명 및 모델명",
-      "content": "주사석 평안고리 키링 / CH5747725"
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
      },
      {
       "noticeCategoryName": "기타 재화",
@@ -442,7 +409,7 @@
      {
       "noticeCategoryName": "기타 재화",
       "noticeCategoryDetailName": "제조자(수입자)",
-      "content": "엠더블유"
+      "content": "럭스링크 협력업체"
      },
      {
       "noticeCategoryName": "기타 재화",
@@ -453,7 +420,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "구름"
+      "attributeValueName": "소띠"
      },
      {
       "attributeTypeName": "수량",
@@ -465,7 +432,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/a09c/2b93bb81f4fb13c975b7ddf4d754a04de44e118aaa4ad9384ef03e9e6048.jpg",
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -474,7 +441,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/773a/25ea8776a58c4d54738083149ba9102e00a021d2c6c387c8362f75b1e5d7.jpg",
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -483,7 +450,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/a98c/aaa7ba1dd929fcd4660a6c22513a502bf6063bebb7a197c2e6a693ab7cf7.jpg",
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -492,7 +459,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/1a2a/88b29c9e848b57ab71603fe888dc9d2ef138f2996ae17e60ee156ac3b445.jpg",
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -501,7 +468,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e926/c439fdfa272b22e2d283ef72b6e8be3a061ed3675b3b04ce001089d8f75d.jpg",
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -510,7 +477,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/66e7/039195124412e85745d3c18df1cbbc659cb767b495adec2a351547d4bb8a.jpg",
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -519,7 +486,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/fe1f/7cb864f1e3da7516eff28b015a837f838115d8123bb86e6635fbaa546bc7.jpg",
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -528,7 +495,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e583/4baa8071250af16716ac34197e0683d5dac594133b954c5285f3aa5f35b1.jpg",
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -537,7 +504,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/ceb7/bc9a0634ce183ffa5591213220c46b9917c1a5630b67be9396ada5cfd009.jpg",
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -546,7 +513,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/7fe7/d19b595c308505a41d307e5f740b034407a3fd70609235a70e7267e1c9b7.jpg",
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -555,7 +522,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/65bd/c4a82672df78d213be2a2ce8f90105eb5828c4fe4f67bb8e3481026fab52.jpg",
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -564,7 +531,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/8896/f76ed52f96825f6a2c3855eccd91e38a28f133ec0446a2ceec5e94a2aa6b.jpg",
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -573,7 +540,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/641b/4d4a584f8f80ba151d558874eeaff6aa8fb9b7e75c16c2de6da56a1a0a1b.jpg",
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -582,7 +549,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/e54f/81634d7759a885f734cb7a150d3ec7d3ec702f74a8959198768ba92d51a4.jpg",
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -591,7 +558,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/ff0b/0e8eab9fd372d65c1c16d5555664222daf41e1d1e18e59b3b4f38cb3dff5.jpg",
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -600,7 +567,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/d6b6/180cf14d0f1bbedc024e51d82c5f977d480d6246708011d793b16670b1b3.jpg",
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -609,7 +576,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/2555/6466ec90d1d0a5403f97f7c71f550fee23d7f41cb37f0f80a64bb8189634.jpg",
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -618,7 +585,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/3453/6eea9ff3f069e0114fe75c5704e39f64265ba47f16fc69e3442c8d4e0cf4.jpg",
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -627,7 +594,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/5cc3/08d94ce288322859bfdb8f8d1db04ae7bc48fdee3aaff1f0631b309e3f29.jpg",
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -636,7 +603,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/1391/65de6e512137391155b1dfb91f22e0b21372cc596ba076dbd8d3b380ea61.jpg",
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -645,25 +612,7 @@
       "contentsType": "IMAGE_NO_SPACE",
       "contentDetails": [
        {
-        "content": "vendor_inventory/0124/1127e1989e207fcc6723f178fa2ee0faedf0e83859f488a0b78535e73fca.jpg",
-        "detailType": "IMAGE"
-       }
-      ]
-     },
-     {
-      "contentsType": "IMAGE_NO_SPACE",
-      "contentDetails": [
-       {
-        "content": "vendor_inventory/4c04/81ddc852de04cf2ddb7678d2fc5fcff53a378cac8c776d0ea85b673fc369.jpg",
-        "detailType": "IMAGE"
-       }
-      ]
-     },
-     {
-      "contentsType": "IMAGE_NO_SPACE",
-      "contentDetails": [
-       {
-        "content": "vendor_inventory/0a95/21f1cf252776831f9605256951a44513deba41d3830ddcf13fa3c9b7e89b.jpg",
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
         "detailType": "IMAGE"
        }
       ]
@@ -672,7 +621,7 @@
       "contentsType": "TEXT",
       "contentDetails": [
        {
-        "content": "상품 정보 구성: 키링 1개(선택한 모양) 소재: 주사석 색상: 붉은색 제조국: 중국",
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
         "detailType": "TEXT"
        }
       ]
@@ -685,31 +634,3171 @@
      }
     ],
     "searchTags": [
-     "경면주사키링",
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
      "행운키링",
      "자동차키링",
+     "차량용소품",
+     "룸미러장식",
      "가방고리",
-     "가방장식",
-     "휴대폰줄",
+     "신년선물",
      "부모님선물",
      "개업선물",
      "답례품",
      "외국인선물",
      "액막이소품",
-     "매듭키링",
-     "전통소품",
-     "신년선물",
-     "집들이선물",
-     "친구선물",
+     "동전키링",
+     "금속키링",
      "생일선물",
-     "붉은키링",
-     "원석키링",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "호랑이띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/d1a4/5f5d0aaea123b51d40845f2ede8ca03f2004b4b3657def51147edd0f2786.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "호랑이띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "토끼띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/49da/afd0d9df609a0dffe3b56532478bfbc7b24d79ae5675a81e5bc2a7fdf9c9.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "토끼띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "용띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/2515/6a6e9c52a218d13006dcad0584217a8f6fa63ace2b8c146b31e7eff91ec2.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "용띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "뱀띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/105e/add766b4abfc23e9252873c0654f8c137b3f90d790cea2933062f1120b45.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "뱀띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "말띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/2996/211ed4adcb0181b8dca8bb893eae94a9846d876e30b0f5c515d331a684da.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "말띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "양띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/f161/659717b59c54dcda405ef8aade0852f0d6892aaea2731d43c8a1e98e128c.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "양띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "원숭이띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3800/636522cb5c6e3fbcc46587cf6527de828174dc5b2534869c7dd8ed80a4fb.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "원숭이띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "닭띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/6edc/2ede339cdc5f0e0bae1a21da1277002f775a50c3fb7dfd2a8f04796d4221.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "닭띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "개띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/fc95/e117c1567e25f2ea232a2de695a2cf5c777ce1b607ebc49910b899221a73.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "개띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "돼지띠",
+    "originalPrice": 6700,
+    "salePrice": 6700,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6027017",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6027017",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/30db/60e693702b25a4aec2f706c62c320adc4a53eb521a48bef053a19199c215.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/ef09/11e42c7e1b04fcac285a54fd467de54182c0ca611ab830f8beaf9d01a9dc.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/51f3/f1abec1edd096e5f6bd0d3df98c3c963d5fe3c984c1004a132f1dcb54b56.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/43c1/fc7085a36e3ec49bde0dac761185a37422a731b5637be6becb6acad9bdb8.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/fc75/2d5ce4c427798c15787ca76617483823b7788fb91496b329c019295846dc.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "12간지 띠별 조롱박 엽전 키링 / CH6027017"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "럭스링크 협력업체"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "돼지띠"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5089/1e8c31c1badcf00b610e08d1f2c39d4984088e67ff9fcba7413782a5ddc6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7162/f84573383ce1ece735273156cf427c79e2932b51eaee7d51da03a76edcf8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8c13/fee02d27579e96771e6555e101840fd2504a3372ee9488c33df299d23882.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4818/1d0226aebfb33fac18bf0b0eb6ef1ec47a64780b1f946ab5078bdd396d79.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9130/50a0e9b696d3fdf4bd75b7baf493afcfb5ace9d9247ad4aa31b65d56046b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8a9d/3699216691be136f7c0e715b3270250136dee79f54c5562895fa4d513db2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d461/22683aa02d316329da5c210aad673585494237b6a8c892071f8b56d82ebb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3373/ffee0c46041fb03cbcaaaca7ceeb1b502ec0abba9aad6674e093e560f0ce.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7760/2c4c5b2ffa2e1b8ea03b15cf18b16b2b2d6711e397c3805237e0046a54fd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f32b/c0e06f6f139f4f6768d5e496985178aac83ee0b6c6356ead368e1d0cab14.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bdc7/d5859d1b269556661bedababe0640695b41c745fba1c457b117e5e14cef1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/947b/d3d480c98137afdd24abec9e5ecc22998680e8282fa70f802d877904f4c4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ca82/20505e7126d842d22f32629fbff37c59bb4f1793eb17a8a91825439f5b07.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dad8/117b69356204c8a2b720046aeb9eef11f2ba76f3c9beea3557a41f77b7e6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a6bd/b79070fe82bd832f16097fa14783f533af77b5547fb314ac5c98125510fb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df93/166359a5f7d1cc81e6613af20e975d5ef1870c119a5ce4daec2f518dfb92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5165/b9c4e49a4e1d307b85821e5968c44e2c55c0a0fb1b087d337bf1eaccc0a2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bb01/9f4197693b38c2d3ddea7733f4cbc44249f74a2e65f2544402d2f6009b96.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2c74/8c8b6787b0683227203e1a5235dde2fe015cf77a256beaf64124377e5d4a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ce92/af6326f078cf8f356dd02068cbbbd3a492a2514d130b789d208ba4ca1eb7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe7/b5599f6ce6943965abfb18bd01cf976f3dde366f7552d3f48c756cc44119.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 키링 1개(선택한 띠) 크기: 띠 펜던트 3.8 x 2.5cm, 고리 3cm 무게: 약 31g 소재: 금속합금, PE 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "12지신",
+     "띠키링",
+     "십이지신",
+     "호리병키링",
+     "행운키링",
+     "자동차키링",
+     "차량용소품",
+     "룸미러장식",
+     "가방고리",
+     "신년선물",
+     "부모님선물",
+     "개업선물",
+     "답례품",
+     "외국인선물",
+     "액막이소품",
+     "동전키링",
+     "금속키링",
+     "생일선물",
+     "가족선물",
      "설날선물"
     ]
    }
   ],
   "requiredDocuments": [],
   "extraInfoMessage": "",
-  "manufacture": "엠더블유"
+  "manufacture": "럭스링크 협력업체"
  }
 ]
