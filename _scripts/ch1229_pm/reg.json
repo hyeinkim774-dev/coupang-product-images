@@ -1,0 +1,4620 @@
+[
+ {
+  "displayCategoryCode": 69846,
+  "sellerProductName": "도톰한 골지 니트 비니 남녀공용 겨울 방한모자 무지 숏비니",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2026-12-29T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "도톰한 골지 니트 비니 남녀공용 겨울 방한모자 무지 숏비니",
+  "brand": "",
+  "generalProductName": "골지 니트 비니",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "CJGLS",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 25875608,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "블랙 1개",
+    "originalPrice": 7200,
+    "salePrice": 7200,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059436",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059436",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/e006/dfe48262dc942d8a5bcdc16323a1d5cb1e3353d23c92d037911786d2d1cb.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/84fc/426b493220b74aa0bc5700cc10ee86ed2074b6104d549c0393cba05c7e92.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d0e6/be1c9cc6c585460fdcf88d4ccf2c28fe193b59c374360603fd8748998651.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/58a3/b87a474c0a36d79c7ad87af714602238f17b758546d8221f1ca9729d9498.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a3e/2743de8d8aa97ea8bcc3af2ecea161834b75286b4c190cfee764abf572d6.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/acf8/4ab8636ca1c965cc68b2a5e1c4b87ad9aecc01b5dd6fab2f0218fcce8924.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "골지 니트 비니 / CH6059436"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "블랙"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "FREE"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c61/3f7c686fa8f6e00efe3acb04f1b9332d173869f57246b99f0133cc6c2de3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ae03/e1834123f6434289ed1e34e1db6ef3b520f0a92cfe5fa19166cbe857b150.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/050c/9f8ca464ee2ad0a49b16bed5534861f847ce96c2cff5a6d4b59cd70f0e4f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1b8f/b10670c253dc2de60bf00fb00e9cbb960d372a0ea2bf5ff362c08dc9aa8d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6e2b/49a44b16198da582fecebee39af97a815fa940324461edf49ac9b316fecd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f17c/3f0e0d6a71584be952e7eb53c8fd614dcfbd8380ee5ab003832a8e4632bd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/71f1/924819f4f90c6019d6a8947ddd37cf9b15494cf01478c4cd2d09f1bad695.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3291/92a7c7a1e0dc971c05344fc0378b63747c95c8d794647b9b59167be0eb90.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5dd6/b0618f9b9159f4fcb7ba6a95ad6a673d7c408cfab45d616c978102424627.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4ade/ebcbd319bf1d58737d44cbaffc73bd548ac1099deeadce9c6541ca4e7374.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/39b9/b24852167d83cec752e5071d6973101b83d1951a347aaf3c44f04f209918.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9303/bbabdc106352081f05651c842f5e1fe864b618d38f961ad58d10f021a41a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f92e/8cff1a71d21bdc3414ed7e1bc2df9cb49e75c48b29eb10b5de246f95e2cb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/45e3/a026d7d72fdab3c6430a60cb2fad1adba912b9505a07b0a2602c4c982525.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ba63/34b765acc5e9be10f9e01dc3e3fd24f6f40ac4f8ca896e69864414dcc1d0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6ffb/5eeb51390775ef40eac92e66222a0200a3698708dd869f2bc5c7ebded067.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bfcb/860f6f27fdd8c2c97fcf961283d4e438530a0655cc751c17cd64ca7bee7f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2341/5232339f3643c83a653e15367f60ad4562a19f473a5baa3a12c1e83c72c2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/293a/19403f24ae36200dc649099c95908546a94e79a32fa8f31b1758f403f5fa.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/054f/a73642f0178f9ef6cca41d78d8845bf41d6a9907841854b19fdddc983c2e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0837/80f2f8bfbc6958c8ed8fb8004ee8ba15926bdb52bb4a6a5518fed326d479.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 비니 1개(선택한 색상) 사이즈: FREE, 남녀공용 크기: 폭 약 20cm, 높이 약 22.5cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털모자",
+     "니트모자",
+     "남자비니",
+     "여자비니",
+     "와치캡",
+     "기본비니",
+     "커플모자",
+     "겨울모자",
+     "등산모자",
+     "스키장모자",
+     "낚시모자",
+     "출퇴근모자",
+     "보온모자",
+     "골지모자",
+     "검정비니",
+     "회색비니",
+     "겨울선물",
+     "러닝모자",
+     "캠핑모자",
+     "방한용품"
+    ]
+   },
+   {
+    "itemName": "네이비 1개",
+    "originalPrice": 7200,
+    "salePrice": 7200,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059436",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059436",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/81c8/8dfd2a2324ce665a8409aa6a239bf2109a5094ae1aa8fa7990afb153f1dd.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/84fc/426b493220b74aa0bc5700cc10ee86ed2074b6104d549c0393cba05c7e92.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d0e6/be1c9cc6c585460fdcf88d4ccf2c28fe193b59c374360603fd8748998651.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/58a3/b87a474c0a36d79c7ad87af714602238f17b758546d8221f1ca9729d9498.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a3e/2743de8d8aa97ea8bcc3af2ecea161834b75286b4c190cfee764abf572d6.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/acf8/4ab8636ca1c965cc68b2a5e1c4b87ad9aecc01b5dd6fab2f0218fcce8924.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "골지 니트 비니 / CH6059436"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "네이비"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "FREE"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c61/3f7c686fa8f6e00efe3acb04f1b9332d173869f57246b99f0133cc6c2de3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ae03/e1834123f6434289ed1e34e1db6ef3b520f0a92cfe5fa19166cbe857b150.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/050c/9f8ca464ee2ad0a49b16bed5534861f847ce96c2cff5a6d4b59cd70f0e4f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1b8f/b10670c253dc2de60bf00fb00e9cbb960d372a0ea2bf5ff362c08dc9aa8d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6e2b/49a44b16198da582fecebee39af97a815fa940324461edf49ac9b316fecd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f17c/3f0e0d6a71584be952e7eb53c8fd614dcfbd8380ee5ab003832a8e4632bd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/71f1/924819f4f90c6019d6a8947ddd37cf9b15494cf01478c4cd2d09f1bad695.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3291/92a7c7a1e0dc971c05344fc0378b63747c95c8d794647b9b59167be0eb90.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5dd6/b0618f9b9159f4fcb7ba6a95ad6a673d7c408cfab45d616c978102424627.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4ade/ebcbd319bf1d58737d44cbaffc73bd548ac1099deeadce9c6541ca4e7374.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/39b9/b24852167d83cec752e5071d6973101b83d1951a347aaf3c44f04f209918.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9303/bbabdc106352081f05651c842f5e1fe864b618d38f961ad58d10f021a41a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f92e/8cff1a71d21bdc3414ed7e1bc2df9cb49e75c48b29eb10b5de246f95e2cb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/45e3/a026d7d72fdab3c6430a60cb2fad1adba912b9505a07b0a2602c4c982525.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ba63/34b765acc5e9be10f9e01dc3e3fd24f6f40ac4f8ca896e69864414dcc1d0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6ffb/5eeb51390775ef40eac92e66222a0200a3698708dd869f2bc5c7ebded067.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bfcb/860f6f27fdd8c2c97fcf961283d4e438530a0655cc751c17cd64ca7bee7f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2341/5232339f3643c83a653e15367f60ad4562a19f473a5baa3a12c1e83c72c2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/293a/19403f24ae36200dc649099c95908546a94e79a32fa8f31b1758f403f5fa.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/054f/a73642f0178f9ef6cca41d78d8845bf41d6a9907841854b19fdddc983c2e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0837/80f2f8bfbc6958c8ed8fb8004ee8ba15926bdb52bb4a6a5518fed326d479.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 비니 1개(선택한 색상) 사이즈: FREE, 남녀공용 크기: 폭 약 20cm, 높이 약 22.5cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털모자",
+     "니트모자",
+     "남자비니",
+     "여자비니",
+     "와치캡",
+     "기본비니",
+     "커플모자",
+     "겨울모자",
+     "등산모자",
+     "스키장모자",
+     "낚시모자",
+     "출퇴근모자",
+     "보온모자",
+     "골지모자",
+     "검정비니",
+     "회색비니",
+     "겨울선물",
+     "러닝모자",
+     "캠핑모자",
+     "방한용품"
+    ]
+   },
+   {
+    "itemName": "그레이 1개",
+    "originalPrice": 7200,
+    "salePrice": 7200,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059436",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059436",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/b8a6/1be73dfe89260f8adebf336fd119f9819208e950c2dea567966fcbd13408.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/84fc/426b493220b74aa0bc5700cc10ee86ed2074b6104d549c0393cba05c7e92.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d0e6/be1c9cc6c585460fdcf88d4ccf2c28fe193b59c374360603fd8748998651.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/58a3/b87a474c0a36d79c7ad87af714602238f17b758546d8221f1ca9729d9498.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a3e/2743de8d8aa97ea8bcc3af2ecea161834b75286b4c190cfee764abf572d6.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/acf8/4ab8636ca1c965cc68b2a5e1c4b87ad9aecc01b5dd6fab2f0218fcce8924.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "골지 니트 비니 / CH6059436"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "그레이"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "FREE"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c61/3f7c686fa8f6e00efe3acb04f1b9332d173869f57246b99f0133cc6c2de3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ae03/e1834123f6434289ed1e34e1db6ef3b520f0a92cfe5fa19166cbe857b150.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/050c/9f8ca464ee2ad0a49b16bed5534861f847ce96c2cff5a6d4b59cd70f0e4f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1b8f/b10670c253dc2de60bf00fb00e9cbb960d372a0ea2bf5ff362c08dc9aa8d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6e2b/49a44b16198da582fecebee39af97a815fa940324461edf49ac9b316fecd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f17c/3f0e0d6a71584be952e7eb53c8fd614dcfbd8380ee5ab003832a8e4632bd.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/71f1/924819f4f90c6019d6a8947ddd37cf9b15494cf01478c4cd2d09f1bad695.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3291/92a7c7a1e0dc971c05344fc0378b63747c95c8d794647b9b59167be0eb90.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5dd6/b0618f9b9159f4fcb7ba6a95ad6a673d7c408cfab45d616c978102424627.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4ade/ebcbd319bf1d58737d44cbaffc73bd548ac1099deeadce9c6541ca4e7374.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/39b9/b24852167d83cec752e5071d6973101b83d1951a347aaf3c44f04f209918.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9303/bbabdc106352081f05651c842f5e1fe864b618d38f961ad58d10f021a41a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f92e/8cff1a71d21bdc3414ed7e1bc2df9cb49e75c48b29eb10b5de246f95e2cb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/45e3/a026d7d72fdab3c6430a60cb2fad1adba912b9505a07b0a2602c4c982525.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ba63/34b765acc5e9be10f9e01dc3e3fd24f6f40ac4f8ca896e69864414dcc1d0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6ffb/5eeb51390775ef40eac92e66222a0200a3698708dd869f2bc5c7ebded067.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/bfcb/860f6f27fdd8c2c97fcf961283d4e438530a0655cc751c17cd64ca7bee7f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2341/5232339f3643c83a653e15367f60ad4562a19f473a5baa3a12c1e83c72c2.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/293a/19403f24ae36200dc649099c95908546a94e79a32fa8f31b1758f403f5fa.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/054f/a73642f0178f9ef6cca41d78d8845bf41d6a9907841854b19fdddc983c2e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0837/80f2f8bfbc6958c8ed8fb8004ee8ba15926bdb52bb4a6a5518fed326d479.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 비니 1개(선택한 색상) 사이즈: FREE, 남녀공용 크기: 폭 약 20cm, 높이 약 22.5cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털모자",
+     "니트모자",
+     "남자비니",
+     "여자비니",
+     "와치캡",
+     "기본비니",
+     "커플모자",
+     "겨울모자",
+     "등산모자",
+     "스키장모자",
+     "낚시모자",
+     "출퇴근모자",
+     "보온모자",
+     "골지모자",
+     "검정비니",
+     "회색비니",
+     "겨울선물",
+     "러닝모자",
+     "캠핑모자",
+     "방한용품"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "중국 OEM"
+ },
+ {
+  "displayCategoryCode": 69198,
+  "sellerProductName": "여성 뽀글이 조끼 브이넥 양털 베스트 빅사이즈 겨울 방한 엄마옷",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2026-12-29T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "여성 뽀글이 조끼 브이넥 양털 베스트 빅사이즈 겨울 방한 엄마옷",
+  "brand": "",
+  "generalProductName": "여성 뽀글이 조끼",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "CJGLS",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 25875608,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "와인레드 3XL(100)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/99e6/834c58f931f8b159fe213cdb5a7397f7c8919f554e9391a3c2d861204bae.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "와인레드"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "3XL(100)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "와인레드 4XL(105)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/99e6/834c58f931f8b159fe213cdb5a7397f7c8919f554e9391a3c2d861204bae.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "와인레드"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "4XL(105)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "와인레드 5XL(110)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/99e6/834c58f931f8b159fe213cdb5a7397f7c8919f554e9391a3c2d861204bae.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "와인레드"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "5XL(110)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "다크브라운 3XL(100)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/1331/76259c763aa935f014089e2e8796e838ebd9c027237f78ab371329bb8f18.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "다크브라운"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "3XL(100)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "다크브라운 4XL(105)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/1331/76259c763aa935f014089e2e8796e838ebd9c027237f78ab371329bb8f18.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "다크브라운"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "4XL(105)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "다크브라운 5XL(110)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/1331/76259c763aa935f014089e2e8796e838ebd9c027237f78ab371329bb8f18.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "다크브라운"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "5XL(110)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "아이보리 3XL(100)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/9a3e/3baae27d8c91e850562fdccb4813cbee5d9da3680106ef017a329e376892.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "아이보리"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "3XL(100)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "아이보리 4XL(105)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/9a3e/3baae27d8c91e850562fdccb4813cbee5d9da3680106ef017a329e376892.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "아이보리"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "4XL(105)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   },
+   {
+    "itemName": "아이보리 5XL(110)",
+    "originalPrice": 13000,
+    "salePrice": 13000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059402",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059402",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/9a3e/3baae27d8c91e850562fdccb4813cbee5d9da3680106ef017a329e376892.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9a56/4b5e35d1ca844b4c1d8e7635678f8231733fd227f4bc1665fa311977943a.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3e9e/e7f7b67ff9e19bbaf69cb7954f7cb778c6f96bd8002935ce7be76515faf1.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3090/7e182e14c416a0bb68459b4243b9ddee86b23895d70d4e563390672ee9a5.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1d55/635469d6fe435851c4e0d1418012da2ecaf9898c67e631f76cf5027f8183.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/35a6/3320fe052b9d89166ec0e0e1a7534eae06f932af142b9d4abbf11856cc81.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "여성 뽀글이 조끼 / CH6059402"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "아이보리"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "5XL(110)"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ea38/ce991c6db33db35f2d89ed4405df409b85f1b41fc9bd2458c123644cc10c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3837/c71f12f4858725876d97e4d2cfbd47450236741e5d3bb9be9eec832ecfe6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/17fb/9e1325169920af3228e24959637868b26a278cb0b0dae877c1d03af80735.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06a7/8e06009fd4e83d9874c186e2d47216e245a71008035dbbf0219683116e09.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/db28/598dcb110fa008ad91eb0ff26d13de9aea58b578b0e45a45de9f9fa78e99.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fb1c/80a0c42af35d62699d62b11e4d1d77dc2a2a682613b8990f0c67b68077d5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d469/b817ec3cab2dd30eea1b474f8afed5db6c6fdb5c3a54a46ab264dd432481.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8296/c2ba9debdcf4c80b1bf5d1c3f119553b14b427344eb75539aec2e6b94dbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cc2f/b5105a0b3ada8734ce97db6ab998bacf2ecae5555e29b66e299454c300c6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/21f6/14ae70b6f0ec69b95d7725bb71cafd08212ab55aec23c25474c661a610d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46ba/d107d365a2f8138a72632e01fe0bfb10240562728db9d315de58391ff283.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d718/c5c6de006f96fdd285b6a8e5949e71fc3c87434c50bfc175b7368a7c884d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/867a/db462a92b47cb4bc0363de1a36398db11783ae3f7d284dce20f718dd537b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4f8a/d0c61a767e0c6feed884b5b0ad8269606adf7dd131a947d68b6d3303b7f7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/001f/e26eef42a69e2270760d3c35bc0d25ac0770c97652472f72e35201817b8c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9d4/bace307679a1f0f0f504f4f7092bb6b36992e850f724d81261cdf1cf3fbb.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ec4/6c9afece6cabc70788ff1a73202eb2c20837e10f9162b473914004d40dc8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93c5/a588bf59a6ca4f1a7ecf16dfd5a27f33acc5c9f22b76ec25b52941511679.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/19c3/a6316ae77e603325de3c57678928d104498df8a0fa8882e63c124efa72df.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/41aa/b410f9ed7c78897156c36fc7b101e37ec3d36c7de999e1183928e4caf20b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f6d7/1b6adc9f9c31962841e76cd6124b721d5380b2c7ebae0c75d5b8674434dc.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 사이즈: 3XL(100) 가슴둘레 108cm 총장 64cm, 4XL(105) 가슴둘레 112cm 총장 66cm, 5XL(110) 가슴둘레 116cm 총장 68cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털조끼",
+     "플리스조끼",
+     "후리스조끼",
+     "보아털조끼",
+     "중년여성조끼",
+     "할머니조끼",
+     "어머니선물",
+     "김장조끼",
+     "실내조끼",
+     "사무실조끼",
+     "큰사이즈조끼",
+     "단추조끼",
+     "방한조끼",
+     "겨울조끼",
+     "집업무복",
+     "홈웨어조끼",
+     "레이어드조끼",
+     "주머니조끼",
+     "부모님선물",
+     "설날선물"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "중국 OEM"
+ },
+ {
+  "displayCategoryCode": 63018,
+  "sellerProductName": "고양이 강아지 마우스 손목 받침대 말랑한 키보드 팜레스트 사무용",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2026-12-29T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "고양이 강아지 마우스 손목 받침대 말랑한 키보드 팜레스트 사무용",
+  "brand": "",
+  "generalProductName": "동물 손목 받침대",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "CJGLS",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 25875608,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "고양이 1개",
+    "originalPrice": 7800,
+    "salePrice": 7800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059448",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059448",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/44ea/05edefc626908ac76c2894593105770c939988511b7527e7197a84fe330c.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d76f/4b53ac3e9fafcc3c3da6d4ae182d79f098351faf6e7b8843883985bcb85f.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/0255/5ee751716bd1fcb81486a51686a8dc04bf87a45a8fd1e8c51ea24d35d7d9.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d6eb/f7426ba5106b3d79d4779ce268b8b0b15d05cc78fa5a22583b0ab3b7db66.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/83e1/7c9d7c69dd6123ad08e2280974abccf987672d4aed9e7d210d480dede857.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "동물 손목 받침대 / CH6059448"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "고양이"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0d92/0e6971d053ee6b1245bad6f371c8fa314ca6eb70b808a87888c4405ac7ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/c336/3a6bb5cfed8e03efb0ed7656220f2fa51b8439b029041a2409ed06288fff.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ea5/425c31343f2e348832401220f21c2dac9106aad9621655941c25055d9508.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/482d/882f36059e2a0f3b0ba0aba51cee4153d5b9a6f45add81f8eeb624cf630a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/215f/3054f8b2b163d775239cde5e918c258fa5c34d75cc8a2f9691fd95532c76.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe8/c1ef4ac9ebc085d3bc1289b45e95e0babe9a2dab213b8be1562c32d094e0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d19d/3f0c8c04576127127d870bc9f14ca0d621f9d421c1f0fcd20ed2cb7a81ab.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3297/5c003b53f2a3d5c988e6c6f7b5987ed21dff81ef1d550bda7266968930ab.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0a16/2f4e58f69369806489437fb5a591604db8fc2001a3c8e340b51bb9a3634a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c1e/bcce9073372947c867ad782d1cbe4855983a3393628231e7a1faf4ba9a1b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df13/8cc00e0c3dc4e7807ebc5e7ea68e6c69dadaccf4c0cfa7492e6f1c0d3e76.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a254/9c95534a44cf0174703e07a06ac8f16aa5733b750be2b706804d5e61d972.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ff8c/a0cf08f521cf808d1f8e6b729665b9355deb900f9a1eb436a7328af11eec.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fab8/7feda4745222bf51ae0e81ed179e6460bc7d296af07c20cca942e462db12.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/595e/7c1e36eb8b9adce8be11c2f4fee1e7642021d08f0072e2427194c62bb956.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0224/e68743df449e8267098a345b7c17d61e7a970a6c45356403dbf8b430617a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/efee/5ab401e7da534ea922fc31742b032c30b721d14c5941794231536a7eed30.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/59bc/0ee94d01b1f90485f8b0c8e5b1865fc708a9159d4e787d7f5355e3629759.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0a13/c6fdf4f3720bc1fd09072ca337b010b199012d1c84548e038837748b0abf.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c89/0b928b25c8cb2dfe6c3c077523774ba824aa3551a4b9ec10145ce996158a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a542/0ae080a7b3785b484589a7c0d1a09f6943a341e6093574db5ff321a48258.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 손목 받침대 1개(선택한 모양) 크기: 약 125mm x 60mm 소재: PU 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "손목쿠션",
+     "마우스받침대",
+     "손목패드",
+     "키보드받침대",
+     "책상소품",
+     "사무실소품",
+     "데스크테리어",
+     "귀여운사무용품",
+     "직장인선물",
+     "동료선물",
+     "친구선물",
+     "시바견소품",
+     "고양이소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "말랑이쿠션",
+     "노트북소품",
+     "생일선물",
+     "신년선물",
+     "회사선물"
+    ]
+   },
+   {
+    "itemName": "강아지 1개",
+    "originalPrice": 7800,
+    "salePrice": 7800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "CH6059448",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "CH6059448",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3bb5/a3d4378a3fe0cd714c3f3b4cb9bdd0b1d6a98d4cff411412c4598fd59011.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d76f/4b53ac3e9fafcc3c3da6d4ae182d79f098351faf6e7b8843883985bcb85f.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/0255/5ee751716bd1fcb81486a51686a8dc04bf87a45a8fd1e8c51ea24d35d7d9.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d6eb/f7426ba5106b3d79d4779ce268b8b0b15d05cc78fa5a22583b0ab3b7db66.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/83e1/7c9d7c69dd6123ad08e2280974abccf987672d4aed9e7d210d480dede857.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "동물 손목 받침대 / CH6059448"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "강아지"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0d92/0e6971d053ee6b1245bad6f371c8fa314ca6eb70b808a87888c4405ac7ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/c336/3a6bb5cfed8e03efb0ed7656220f2fa51b8439b029041a2409ed06288fff.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7ea5/425c31343f2e348832401220f21c2dac9106aad9621655941c25055d9508.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/482d/882f36059e2a0f3b0ba0aba51cee4153d5b9a6f45add81f8eeb624cf630a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/215f/3054f8b2b163d775239cde5e918c258fa5c34d75cc8a2f9691fd95532c76.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0fe8/c1ef4ac9ebc085d3bc1289b45e95e0babe9a2dab213b8be1562c32d094e0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d19d/3f0c8c04576127127d870bc9f14ca0d621f9d421c1f0fcd20ed2cb7a81ab.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3297/5c003b53f2a3d5c988e6c6f7b5987ed21dff81ef1d550bda7266968930ab.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0a16/2f4e58f69369806489437fb5a591604db8fc2001a3c8e340b51bb9a3634a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c1e/bcce9073372947c867ad782d1cbe4855983a3393628231e7a1faf4ba9a1b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/df13/8cc00e0c3dc4e7807ebc5e7ea68e6c69dadaccf4c0cfa7492e6f1c0d3e76.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a254/9c95534a44cf0174703e07a06ac8f16aa5733b750be2b706804d5e61d972.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/ff8c/a0cf08f521cf808d1f8e6b729665b9355deb900f9a1eb436a7328af11eec.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fab8/7feda4745222bf51ae0e81ed179e6460bc7d296af07c20cca942e462db12.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/595e/7c1e36eb8b9adce8be11c2f4fee1e7642021d08f0072e2427194c62bb956.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0224/e68743df449e8267098a345b7c17d61e7a970a6c45356403dbf8b430617a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/efee/5ab401e7da534ea922fc31742b032c30b721d14c5941794231536a7eed30.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/59bc/0ee94d01b1f90485f8b0c8e5b1865fc708a9159d4e787d7f5355e3629759.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0a13/c6fdf4f3720bc1fd09072ca337b010b199012d1c84548e038837748b0abf.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0c89/0b928b25c8cb2dfe6c3c077523774ba824aa3551a4b9ec10145ce996158a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a542/0ae080a7b3785b484589a7c0d1a09f6943a341e6093574db5ff321a48258.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 손목 받침대 1개(선택한 모양) 크기: 약 125mm x 60mm 소재: PU 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "손목쿠션",
+     "마우스받침대",
+     "손목패드",
+     "키보드받침대",
+     "책상소품",
+     "사무실소품",
+     "데스크테리어",
+     "귀여운사무용품",
+     "직장인선물",
+     "동료선물",
+     "친구선물",
+     "시바견소품",
+     "고양이소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "말랑이쿠션",
+     "노트북소품",
+     "생일선물",
+     "신년선물",
+     "회사선물"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "중국 OEM"
+ }
+]
