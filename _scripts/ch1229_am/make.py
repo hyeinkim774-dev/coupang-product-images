@@ -14,7 +14,7 @@ class S(b5.S2):
         s.m=[Image.open(f'/tmp/src/{code}_main').convert('RGB')]
 b5.S2=S
 def vp(p): h=hashlib.sha256(open(p,'rb').read()).hexdigest(); return f'vendor_inventory/{h[:4]}/{h[4:]}.jpg'
-paths={}
+paths=json.load(open(HERE+'/paths.json')) if os.path.exists(HERE+'/paths.json') else {}
 for C in sys.argv[1:] or CFG:
     full=direct6.make(C); od=os.path.abspath(f'{HERE}/../../v6_tiles/{C}'); os.makedirs(od,exist_ok=True)
     for n,y in enumerate(range(0,full.height,860),1): full.crop((0,y,860,y+860)).save(f'{od}/{n:02d}.jpg',quality=90)
