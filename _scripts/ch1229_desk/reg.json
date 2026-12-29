@@ -1,0 +1,2280 @@
+[
+ {
+  "displayCategoryCode": 63017,
+  "sellerProductName": "PU 가죽 데스크매트 생활방수 키보드 마우스 장패드 80x40 사무용",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2026-12-30T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "PU 가죽 데스크매트 생활방수 키보드 마우스 장패드 80x40 사무용",
+  "brand": "",
+  "generalProductName": "PU 가죽 데스크매트",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "HANJIN",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 0,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "블랙 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/ea70/680a0c63491e0a15cd3eb27b40192dcfefdea97c41dc54728ca79802dd55.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "블랙"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   },
+   {
+    "itemName": "라이트 그레이 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/bde5/2104f4856dc93ba0273bb0bf716219085ce95a51a156c10408f3a7534076.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "라이트 그레이"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   },
+   {
+    "itemName": "스카이블루 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3b11/5a9849e780106a43363a005cbd25c25a3d3ae727808b98a17261d3081881.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "스카이블루"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   },
+   {
+    "itemName": "핑크 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/2f05/418c21cca38be01c06de037598164cbfff4d896cd9b46dd566513e482e14.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "핑크"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   },
+   {
+    "itemName": "퍼플 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/e228/89fac24d5b9a957c2ff3c61ac74bd5918ff431ddec25ea18872781d772c2.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "퍼플"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   },
+   {
+    "itemName": "올리브그린 1개",
+    "originalPrice": 9000,
+    "salePrice": 9000,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "OCWFGJOLG",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "OCWFGJOLG",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/7855/c82100b7990085ff35dadaa045c67e3708f89e11a3395a07a5ed3bcd712f.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/c8ab/e11f57e80062499ab604bd42913998c1b96514ca34cd9d86c1af15582f75.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/13d1/26dd8e2b576ecdf447a8c33ed6f4a23a91bdeb1c96be2f8c7ad7cd405feb.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d604/dcf89bc7bf6e329dfa6c07e865a759828f53a7e8666213eab0aa80165712.jpg"
+     },
+     {
+      "imageOrder": 4,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/42d3/c544e4b1ad68577b085f968ae081432e59cc8859e87c150b69eebe99ab93.jpg"
+     },
+     {
+      "imageOrder": 5,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/f3a9/2dcb6a3fed1c970801b3e34fa2a4010a31667ab927f114b995ee3b54dc61.jpg"
+     },
+     {
+      "imageOrder": 6,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/d659/5d012fd529726bcf073a17a79ae4ba113b29f86e1aa130e08cd8f3705954.jpg"
+     },
+     {
+      "imageOrder": 7,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/3745/d1479eefb0c4bbe231d7c10f569f55b2d61ed7f50509aba502e69bf09770.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "품명 및 모델명",
+      "content": "PU 가죽 데스크매트 / OCWFGJOLG"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "인증/허가 사항",
+      "content": "해당사항없음"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조국(원산지)",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "중국 OEM"
+     },
+     {
+      "noticeCategoryName": "기타 재화",
+      "noticeCategoryDetailName": "소비자상담 관련 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "올리브그린"
+     },
+     {
+      "attributeTypeName": "수량",
+      "attributeValueName": "1개"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7c19/55a32f691a0ec9501d8c0495cc3acee399bb137b7cf6d9f611ed6a0397db.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/791a/84091cb7f94f4a33f22fa917d3af9a8868c401a158d16011011dd730e86f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/942d/c960fc3f8cbda0c405af409f40e30067965251a7d520d2964753406a4709.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4336/4adbc5c3d0441fa9a32a9a3db364a4b08dfa4000e235af72f37c47f40a8a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e846/ba7cce9bc0dcf18272bf0648177526b10779b82d9de8e80d0f2544bd07e7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/086a/a82a9cded002fb9182e8465805793b4f7dbfbaf598ad29f1b73cd56608ef.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c84/1628181797c7a79ab395bc99f9f03558f1911ec08e975fd1e868531ee9b1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e76c/ffc4f1bda4a209d7573279be27c50e7ba674f019db92d197b208f48e23f6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4841/13ba5d4a3b4ba5c9ba99fb7b0e5c1c80574eaa6d40add9e5ae5530b84a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6494/0e3cdfe01b305b5d3c8d80121670045c9261c33a7367089617980463ca2f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b815/c86b2fc7e25b93f685cdcf7ec670f46f13c9b312bf6ae590ad7fecda96d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7eb3/00d1c97c14054d2c775c42ede2c320f5f10fb93576c7655e70c9cd670e38.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d3c8/a6b28b013fd926b9fc0b0a2bc726ba576728935acc656160b72ae08e7c6f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0aa4/153a98c7d1745d33849475a533ad77ad92532d52856cda298f1a8d9eb2ca.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3c76/c8f4990885c6220663c7e3bb7b083ebd30bf6fa02fc1b5e33f7b175ca954.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3057/70ab636b8253a1944397c0001d27c783348939b28efedfdc217486721a3b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a86b/2213b755a8dc07d8e6ba4cecffb502223458ece60a3010e9078f646ad770.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b18d/0e4620135b085c79c55c6b09312c7ff339933d5fd00b64f8c5cc6860b1d6.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/93f1/ed1be637abc09efd3f6f8c8a32c6d036276d714b8aadd4eab184fe4cf620.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/64c6/691a8fd84ad9534f24c106df94082158db918cd32b210b35e18b977b9006.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a06f/f4a2c919f7e1c423bc7a3d1eabe15278d24fd6088553444cc600c99f14a5.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2158/b1716c93a52045518199d434db15c8df012250f39a63cf4a5ba23ace02fe.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/dd61/894b364471a4cd139640b21beeec4ea93f15c7c35fb8630f3fa0322fd89f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8d72/c4dda3d0cc19ec20c2228bb51827f6fce5cd8c739a445427872b5a47df9f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/3862/ee885e18f86448ad644c37fe9c82b9afebbe25e5b9d1ddeb23fb3721e6b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b574/98f8fd5e0c1c610e2236c36405f0de98841d94d2a18d2e5553b5835e7ab4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 데스크매트 1장(선택한 색상) 크기: 약 80 x 40cm 무게: 약 194g 소재: PU(겉면), 스웨이드(밑면) 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "책상매트",
+     "책상패드",
+     "대형마우스패드",
+     "와이드마우스패드",
+     "긴마우스패드",
+     "롱패드",
+     "데스크패드",
+     "책상깔개",
+     "데스크테리어",
+     "사무실소품",
+     "재택근무용품",
+     "컴퓨터용품",
+     "노트북패드",
+     "책상보호매트",
+     "공부방책상",
+     "직장인선물",
+     "신학기준비물",
+     "무지마우스패드",
+     "게이밍패드",
+     "사무실책상"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "중국 OEM"
+ }
+]
