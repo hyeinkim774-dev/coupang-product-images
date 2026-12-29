@@ -967,8 +967,8 @@
   "items": [
    {
     "itemName": "비휴/6mm",
-    "originalPrice": 8200,
-    "salePrice": 8200,
+    "originalPrice": 7700,
+    "salePrice": 7700,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -1313,8 +1313,8 @@
    },
    {
     "itemName": "비휴/8mm",
-    "originalPrice": 9000,
-    "salePrice": 9000,
+    "originalPrice": 8400,
+    "salePrice": 8400,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -1659,8 +1659,8 @@
    },
    {
     "itemName": "비휴/10mm",
-    "originalPrice": 9700,
-    "salePrice": 9700,
+    "originalPrice": 9100,
+    "salePrice": 9100,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -2005,8 +2005,8 @@
    },
    {
     "itemName": "쌍비휴/6mm",
-    "originalPrice": 9700,
-    "salePrice": 9700,
+    "originalPrice": 9100,
+    "salePrice": 9100,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -2351,8 +2351,8 @@
    },
    {
     "itemName": "쌍비휴/8mm",
-    "originalPrice": 10500,
-    "salePrice": 10500,
+    "originalPrice": 9900,
+    "salePrice": 9900,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
@@ -2697,8 +2697,8 @@
    },
    {
     "itemName": "쌍비휴/10mm",
-    "originalPrice": 11200,
-    "salePrice": 11200,
+    "originalPrice": 10600,
+    "salePrice": 10600,
     "maximumBuyCount": 999,
     "maximumBuyForPerson": 0,
     "maximumBuyForPersonPeriod": 1,
