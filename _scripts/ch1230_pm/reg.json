@@ -7392,5 +7392,4035 @@
   "requiredDocuments": [],
   "extraInfoMessage": "",
   "manufacture": "(주)몽돌"
+ },
+ {
+  "displayCategoryCode": 42108,
+  "sellerProductName": "겨울 방한 털슬리퍼 사무실 털실내화 거실화 4cm 통굽 남녀공용",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2026-12-30T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "겨울 방한 털슬리퍼 사무실 털실내화 거실화 4cm 통굽 남녀공용",
+  "brand": "",
+  "generalProductName": "방한 털슬리퍼",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "CJGLS",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 23775584,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "베이지 235-245",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/e6b9/ce14c234018a53815b97e027deac48830b82708d569a0402a1ae6d4c5b85.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "235-245"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "베이지 245-255",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/e6b9/ce14c234018a53815b97e027deac48830b82708d569a0402a1ae6d4c5b85.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "245-255"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "베이지 260-270",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/e6b9/ce14c234018a53815b97e027deac48830b82708d569a0402a1ae6d4c5b85.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "260-270"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "브라운 235-245",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/462d/0b0b8a670c3f29f1ceb8707ac96c1150fb711903297e3e82aa92af7c5b44.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "브라운"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "235-245"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "브라운 245-255",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/462d/0b0b8a670c3f29f1ceb8707ac96c1150fb711903297e3e82aa92af7c5b44.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "브라운"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "245-255"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "브라운 260-270",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/462d/0b0b8a670c3f29f1ceb8707ac96c1150fb711903297e3e82aa92af7c5b44.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "브라운"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "260-270"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "그레이 235-245",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/f8d2/fe887fd692e8b0b32374b4ff48005d6e75fd7177efd4e54184fcf85154d8.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "그레이"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "235-245"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "그레이 245-255",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/f8d2/fe887fd692e8b0b32374b4ff48005d6e75fd7177efd4e54184fcf85154d8.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "그레이"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "245-255"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "그레이 260-270",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/f8d2/fe887fd692e8b0b32374b4ff48005d6e75fd7177efd4e54184fcf85154d8.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "그레이"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "260-270"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "블랙 235-245",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3895/535bf877756ebe34afbde2c544561cd18e13a829420a17fdc18c7ef43f55.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "블랙"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "235-245"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "블랙 245-255",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3895/535bf877756ebe34afbde2c544561cd18e13a829420a17fdc18c7ef43f55.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "블랙"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "245-255"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   },
+   {
+    "itemName": "블랙 260-270",
+    "originalPrice": 10800,
+    "salePrice": 10800,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG11467393",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG11467393",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/3895/535bf877756ebe34afbde2c544561cd18e13a829420a17fdc18c7ef43f55.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/1a61/0bef5333425ecc22f231ce5b1c41d5480cd7aef7bc438bd0567b9459dd10.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/4da7/b01e133250af41fb2aaaa10fb4d1a25a990bcaf9b7f0b008fe4d86892b50.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/325d/99f856720109e290f66031ab1af56f7031a031e27fc020ba97da53117f51.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제품의 주소재(운동화인 경우에는 겉감,안감을 구분하여 표시)",
+      "content": "스웨이드 느낌 합성소재, 털 안감, TPR 밑창"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지, 브라운, 그레이, 블랙"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "치수",
+      "content": "235~270mm, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "취급시 주의사항",
+      "content": "물에 젖지 않게 하고 오염은 마른 천으로 닦기"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "구두/신발",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "블랙"
+     },
+     {
+      "attributeTypeName": "신발사이즈",
+      "attributeValueName": "260-270"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d1cb/5970766644fa87b1ef3fad15fe2b8c80e965ac8950c84bd578b4c1d9457b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/173d/4450f82d9311aa3ec8e31f0f85ba1a71b0374281d403d78f6c23cafde0e8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/05d3/667c10349127134473f53bf3a640f06ba622369e5e41447066e20bfde8d4.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/75ea/d1be657400f19504260170e4059cc7259fd1d62a48070cff7b98737c162a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/e216/1a1cc25591febb32facad522a8c08ac21dfccefd917c27263ab9be3553ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a111/501599c523877431711930e24b70fd5078e0c31cd46e3f632e7b3d0d4739.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a391/121920165a8d24e4c638046c3ae945b866cc0386f01979153b5b629902b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/428a/5ad73b3f3b70f5f09a66134ed5bec922af00be11b765f09431191de01fe8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5a47/2fbc731ffe1f1bf8a55661cf8e5d9c8348c940c82be0e9de210f5cfbd595.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/11d4/6d2e94d6042733ca6c8be070247e9e49a89cc8e5c972246b517c6e86394a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/36cd/ed60e0b767a96e6a20133a62dec4dee5e5512b913a6e8680b6b43def7a01.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8597/0b7b1a978656f3d06b9365f6a3a78957423b39ba59db2e38e24b725f9e24.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a56a/1ed5734ce3f9ca52455cdce272bc3b2b07e0362de8c01c78cdb6b7ea511e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d9a3/a02d4b295f7be433ca5219a59b796836db6306f76e703395ff5f6adc6f1a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/823b/02efa899b46c927da07ebab926978d6f5bdb78d8272336c8d59bb647868f.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a416/6051f9d28e06e618765d97f231c4226f5ee1e680bc5c5a591badfabf5945.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a053/fe5b74ca2a821176c30aa13a85072d190d6d086dda52c0b5c795891a7e85.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/7b9d/26e9e41a8417a35ad466cb694e5d060289c2a8e80e16ff05a9d462c96b8e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1f27/03c3605b12b6e8449268c5b447aa36134b0e3b84c0eea0b1d485449fec78.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6d4c/8737d00d58ef2f9ee98d4ddc78db4000fb6aa15c8aa04703babd51676f54.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/63fb/3a24b07cbf490772c89940196756c58e5e91260eb29aabce2fbd7827f69a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/f73e/197bad734c8f6c99c2843d89da4fa42672e4cdc4023b0d51fd19aa1ed922.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 슬리퍼 1켤레(선택한 옵션) 사이즈: 235-245mm(38-39호), 245-255mm(40-41호), 260-270mm(42-43호) 굽 높이 약 4cm 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "털신발",
+     "겨울슬리퍼",
+     "방한화",
+     "털안감슬리퍼",
+     "퍼슬리퍼",
+     "뮬슬리퍼",
+     "실내슬리퍼",
+     "회사슬리퍼",
+     "여자털슬리퍼",
+     "남자털슬리퍼",
+     "커플슬리퍼",
+     "키높이슬리퍼",
+     "따뜻한실내화",
+     "보온슬리퍼",
+     "겨울실내화",
+     "학생실내화",
+     "집들이선물",
+     "겨울선물",
+     "홈슬리퍼",
+     "스웨이드슬리퍼"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "(주)몽돌"
  }
 ]
