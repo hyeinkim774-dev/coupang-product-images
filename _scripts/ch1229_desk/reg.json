@@ -126,6 +126,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "블랙계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [
@@ -500,6 +530,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "그레이계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [
@@ -874,6 +934,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "블루계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [
@@ -1248,6 +1338,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "핑크계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [
@@ -1622,6 +1742,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "바이올렛/보라계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [
@@ -1996,6 +2146,36 @@
      {
       "attributeTypeName": "수량",
       "attributeValueName": "1개"
+     },
+     {
+      "attributeTypeName": "마우스패드 종류",
+      "attributeValueName": "게이밍용(장패드)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "색상계열",
+      "attributeValueName": "그린계열",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "특별한 기능",
+      "attributeValueName": "미끄럼 방지 바닥",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "품목 모양",
+      "attributeValueName": "확장(긴 직사각형)",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "상품 재질",
+      "attributeValueName": "인조 가죽",
+      "exposed": "NONE"
+     },
+     {
+      "attributeTypeName": "사이즈",
+      "attributeValueName": "80x40cm",
+      "exposed": "NONE"
      }
     ],
     "contents": [

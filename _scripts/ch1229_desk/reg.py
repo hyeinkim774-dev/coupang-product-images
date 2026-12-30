@@ -31,4 +31,9 @@ for c,g in G.items():
      deliveryMethod='SEQUENCIAL',deliveryCompanyCode='HANJIN',deliveryChargeType='FREE',deliveryCharge=0,freeShipOverAmount=0,deliveryChargeOnReturn=3000,remoteAreaDeliverable='Y',unionDeliveryType='NOT_UNION_DELIVERY',
      returnCenterCode='1002801966',returnChargeName='하음 반품지',companyContactNumber=TEL,returnZipCode='06218',returnAddress='서울특별시 강남구 선릉로69길 5-8',returnAddressDetail='빛탑 1층',returnCharge=3000,
      outboundShippingPlaceCode=25893125,vendorUserId='',requested=False,items=items,requiredDocuments=[],extraInfoMessage='',manufacture=g['mk']))
+CF={'블랙':'블랙계열','라이트 그레이':'그레이계열','스카이블루':'블루계열','핑크':'핑크계열','퍼플':'바이올렛/보라계열','올리브그린':'그린계열'}
+for o in out:
+    for i in o['items']:
+        c0=i['attributes'][0]['attributeValueName']
+        i['attributes']+=[dict(attributeTypeName=k,attributeValueName=v,exposed='NONE') for k,v in (('마우스패드 종류','게이밍용(장패드)'),('색상계열',CF[c0]),('특별한 기능','미끄럼 방지 바닥'),('품목 모양','확장(긴 직사각형)'),('상품 재질','인조 가죽'),('사이즈','80x40cm'))]
 json.dump(out,open(H+'/reg.json','w'),ensure_ascii=False,indent=1); print([(o['sellerProductName'],len(o['sellerProductName']),len(o['items'])) for o in out])
