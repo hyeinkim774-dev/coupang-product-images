@@ -29,7 +29,7 @@
   "requested": false,
   "items": [
    {
-    "itemName": "조거형 블랙 3XL",
+    "itemName": "블랙(조거형) 3XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -126,7 +126,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "조거형 블랙"
+      "attributeValueName": "블랙(조거형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -431,7 +431,7 @@
     ]
    },
    {
-    "itemName": "조거형 블랙 5XL",
+    "itemName": "블랙(조거형) 5XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -528,7 +528,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "조거형 블랙"
+      "attributeValueName": "블랙(조거형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -833,7 +833,7 @@
     ]
    },
    {
-    "itemName": "조거형 그레이 3XL",
+    "itemName": "그레이(조거형) 3XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -930,7 +930,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "조거형 그레이"
+      "attributeValueName": "그레이(조거형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -1235,7 +1235,7 @@
     ]
    },
    {
-    "itemName": "조거형 그레이 5XL",
+    "itemName": "그레이(조거형) 5XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -1332,7 +1332,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "조거형 그레이"
+      "attributeValueName": "그레이(조거형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -1637,7 +1637,7 @@
     ]
    },
    {
-    "itemName": "일자형 블랙 3XL",
+    "itemName": "블랙(일자형) 3XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -1734,7 +1734,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "일자형 블랙"
+      "attributeValueName": "블랙(일자형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -2039,7 +2039,7 @@
     ]
    },
    {
-    "itemName": "일자형 블랙 5XL",
+    "itemName": "블랙(일자형) 5XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -2136,7 +2136,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "일자형 블랙"
+      "attributeValueName": "블랙(일자형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -2441,7 +2441,7 @@
     ]
    },
    {
-    "itemName": "일자형 그레이 3XL",
+    "itemName": "그레이(일자형) 3XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -2538,7 +2538,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "일자형 그레이"
+      "attributeValueName": "그레이(일자형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -2843,7 +2843,7 @@
     ]
    },
    {
-    "itemName": "일자형 그레이 5XL",
+    "itemName": "그레이(일자형) 5XL",
     "originalPrice": 10100,
     "salePrice": 10100,
     "maximumBuyCount": 999,
@@ -2940,7 +2940,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "일자형 그레이"
+      "attributeValueName": "그레이(일자형)"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -7423,7 +7423,7 @@
   "requested": false,
   "items": [
    {
-    "itemName": "베이지 235-245",
+    "itemName": "베이지 240",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -7514,7 +7514,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "235-245"
+      "attributeValueName": "240"
      }
     ],
     "contents": [
@@ -7756,7 +7756,7 @@
     ]
    },
    {
-    "itemName": "베이지 245-255",
+    "itemName": "베이지 250",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -7847,7 +7847,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "245-255"
+      "attributeValueName": "250"
      }
     ],
     "contents": [
@@ -8089,7 +8089,7 @@
     ]
    },
    {
-    "itemName": "베이지 260-270",
+    "itemName": "베이지 265",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -8180,7 +8180,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "260-270"
+      "attributeValueName": "265"
      }
     ],
     "contents": [
@@ -8422,7 +8422,7 @@
     ]
    },
    {
-    "itemName": "브라운 235-245",
+    "itemName": "브라운 240",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -8513,7 +8513,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "235-245"
+      "attributeValueName": "240"
      }
     ],
     "contents": [
@@ -8755,7 +8755,7 @@
     ]
    },
    {
-    "itemName": "브라운 245-255",
+    "itemName": "브라운 250",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -8846,7 +8846,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "245-255"
+      "attributeValueName": "250"
      }
     ],
     "contents": [
@@ -9088,7 +9088,7 @@
     ]
    },
    {
-    "itemName": "브라운 260-270",
+    "itemName": "브라운 265",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -9179,7 +9179,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "260-270"
+      "attributeValueName": "265"
      }
     ],
     "contents": [
@@ -9421,7 +9421,7 @@
     ]
    },
    {
-    "itemName": "그레이 235-245",
+    "itemName": "그레이 240",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -9512,7 +9512,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "235-245"
+      "attributeValueName": "240"
      }
     ],
     "contents": [
@@ -9754,7 +9754,7 @@
     ]
    },
    {
-    "itemName": "그레이 245-255",
+    "itemName": "그레이 250",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -9845,7 +9845,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "245-255"
+      "attributeValueName": "250"
      }
     ],
     "contents": [
@@ -10087,7 +10087,7 @@
     ]
    },
    {
-    "itemName": "그레이 260-270",
+    "itemName": "그레이 265",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -10178,7 +10178,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "260-270"
+      "attributeValueName": "265"
      }
     ],
     "contents": [
@@ -10420,7 +10420,7 @@
     ]
    },
    {
-    "itemName": "블랙 235-245",
+    "itemName": "블랙 240",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -10511,7 +10511,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "235-245"
+      "attributeValueName": "240"
      }
     ],
     "contents": [
@@ -10753,7 +10753,7 @@
     ]
    },
    {
-    "itemName": "블랙 245-255",
+    "itemName": "블랙 250",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -10844,7 +10844,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "245-255"
+      "attributeValueName": "250"
      }
     ],
     "contents": [
@@ -11086,7 +11086,7 @@
     ]
    },
    {
-    "itemName": "블랙 260-270",
+    "itemName": "블랙 265",
     "originalPrice": 10800,
     "salePrice": 10800,
     "maximumBuyCount": 999,
@@ -11177,7 +11177,7 @@
      },
      {
       "attributeTypeName": "신발사이즈",
-      "attributeValueName": "260-270"
+      "attributeValueName": "265"
      }
     ],
     "contents": [
