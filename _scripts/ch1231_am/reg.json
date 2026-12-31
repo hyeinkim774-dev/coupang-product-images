@@ -455,7 +455,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "스킨(2세트)"
+      "attributeValueName": "스킨+스킨"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -1123,7 +1123,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "블랙(2세트)"
+      "attributeValueName": "블랙+블랙"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -1788,7 +1788,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "블랙(2세트)"
+      "attributeValueName": "블랙+블랙"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",
@@ -2392,7 +2392,7 @@
     "attributes": [
      {
       "attributeTypeName": "색상",
-      "attributeValueName": "그레이(2세트)"
+      "attributeValueName": "그레이+그레이"
      },
      {
       "attributeTypeName": "패션의류/잡화 사이즈",

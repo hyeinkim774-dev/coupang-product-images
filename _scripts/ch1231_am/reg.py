@@ -10,7 +10,7 @@ def inner(sex,cols,p1,p2,cat):
     f=[]
     for c in cols:
         for n,p in ((1,p1),(2,p2)):
-            f.append((f'{c} FREE {n}세트',{'색상':c if n==1 else f'{c}({n}세트)','패션의류/잡화 사이즈':'FREE'},f'opt_{c}',p,'DG5584200' if n==1 else 'DG5584200_2',n))
+            f.append((f'{c} FREE {n}세트',{'색상':c if n==1 else f'{c}+{c}','패션의류/잡화 사이즈':'FREE'},f'opt_{c}',p,'DG5584200' if n==1 else 'DG5584200_2',n))
     return f
 G={
 'DG5584200w':dict(name='여성 경량 내의세트 얇은 긴팔 라운드넥 겨울 내복 상하의',gen='여성 경량 내의세트',cat=CAT['w'],mk='(주)몽돌',mat='폴리에스터 95%, 스판덱스 5%',size='FREE(44~88), 상세페이지 사이즈표 참조',col='스킨, 블랙',
