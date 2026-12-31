@@ -3,7 +3,7 @@ import json,os
 H=os.path.dirname(os.path.abspath(__file__)); P=json.load(open(H+'/paths.json')); TEL='070-4571-8389'; t=lambda s:s.split(',')
 CL=t('화이트,블랙,아이보리,연핑크,연그레이,스카이,딥그레이,네온,레드,퍼플,핫핑크,옐로우,오렌지,네이비')
 G={
-'DG54578161_5':dict(name='매듭없는 클립 신발끈 5켤레 100cm 운동화끈 끈 10개 클립 20개',gen='클립 신발끈 5켤레',cat=68030,price=6700,unit=5,mk='중국 OEM',place=int(os.environ.get('PLACE_CLIP',0)),
+'DG54578161_5':dict(name='매듭없는 클립 신발끈 5켤레 100cm 운동화끈 끈 10개 클립 20개',gen='클립 신발끈 5켤레',cat=68030,price=6700,unit=5,mk='중국 OEM',place=int(os.environ.get('PLACE_CLIP',25895252)),
  opts=[(f'{c} 5켤레',{'색상':c,'패션의류/잡화 사이즈':'100cm','수량':'5개'},f'opt_{c}') for c in CL],
  more={'신발끈 종류':'운동화용','신발끈 고정방식':'클립/핀형','신발끈 형태':'평끈 (납작형)'},
  x=['x1','x2'],txt='구성: 같은 색 5켤레분(끈 10개, 클립 20개) 길이: 100cm 폭: 약 0.5cm 제조국: 중국',
