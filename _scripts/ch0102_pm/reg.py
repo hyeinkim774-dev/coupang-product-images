@@ -2,7 +2,7 @@
 import json,os
 H=os.path.dirname(os.path.abspath(__file__)); C='DG60862199'; p=json.load(open(H+'/paths.json'))[C]; TEL='070-4571-8389'; PR=6300
 N='차량용 앞유리 성에방지 커버 자동차 눈덮개 겨울 서리 158x94cm'
-T='성에커버,서리방지커버,결빙방지,눈커버,유리덮개,윈드실드커버,앞창덮개,겨울차량용품,자동차용품,차량용품,성에제거,눈치우기,제설용품,폭설대비,한파대비,야외주차,출근준비,실버커버,초보운전자선물,방한커버'.split(',')
+T='성에커버,서리방지커버,앞유리커버,눈커버,유리덮개,윈드실드커버,앞창덮개,겨울차량용품,자동차용품,차량용품,성에제거,눈치우기,제설용품,폭설대비,한파대비,야외주차,출근준비,실버커버,초보운전자선물,방한커버'.split(',')
 assert len(set(T))==20 and len(N)<=45
 cont=[dict(contentsType='IMAGE_NO_SPACE',contentDetails=[dict(content=p[k],detailType='IMAGE')]) for k in sorted(p) if k[:2].isdigit()]
 cont.append(dict(contentsType='TEXT',contentDetails=[dict(content='상품 정보 구성: 성에방지 커버 1개 크기: 가로 158cm 세로 94cm 재질: 알루미늄 필름, 면 고정: 양쪽 날개, 와이퍼 제조국: 중국',detailType='TEXT')]))
