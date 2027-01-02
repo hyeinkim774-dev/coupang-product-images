@@ -1,7 +1,7 @@
 # 추가 사진용 정사각형 자르기 → v6_tiles/<코드>/x*.jpg, paths.json에 추가
 import json,os,hashlib
 from PIL import Image
-X={'DG14574576':('DG14574576',[(0,1560,860,2420),(0,3208,860,3752),(0,12953,860,13728)])}
+X={'DG3201832':('DG3201832',[(0,6709,860,7570),(0,3560,860,4280),(0,20280,655,21250)]),'DG14574576':('DG14574576',[(0,1560,860,2420),(0,3208,860,3752),(0,12953,860,13728)])}
 H=os.path.dirname(os.path.abspath(__file__)); P=json.load(open(H+'/paths.json'))
 def add(c,k,im):
     p=f'{H}/../../v6_tiles/{c}/{k}.jpg'; im.save(p,quality=93)

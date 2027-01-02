@@ -1584,5 +1584,1473 @@
   "requiredDocuments": [],
   "extraInfoMessage": "",
   "manufacture": "(주)몽돌"
+ },
+ {
+  "displayCategoryCode": 69198,
+  "sellerProductName": "여성 뽀글이 조끼 지퍼 단추 양털 베스트 겨울 방한 실내 사무실",
+  "vendorId": "A01556552",
+  "saleStartedAt": "2027-01-01T00:00:00",
+  "saleEndedAt": "2099-01-01T23:59:59",
+  "displayProductName": "여성 뽀글이 조끼 지퍼 단추 양털 베스트 겨울 방한 실내 사무실",
+  "brand": "",
+  "generalProductName": "여성 뽀글이 양털 조끼",
+  "productGroup": "",
+  "deliveryMethod": "SEQUENCIAL",
+  "deliveryCompanyCode": "CJGLS",
+  "deliveryChargeType": "FREE",
+  "deliveryCharge": 0,
+  "freeShipOverAmount": 0,
+  "deliveryChargeOnReturn": 3000,
+  "remoteAreaDeliverable": "Y",
+  "unionDeliveryType": "NOT_UNION_DELIVERY",
+  "returnCenterCode": "1002801966",
+  "returnChargeName": "하음 반품지",
+  "companyContactNumber": "070-4571-8389",
+  "returnZipCode": "06218",
+  "returnAddress": "서울특별시 강남구 선릉로69길 5-8",
+  "returnAddressDetail": "빛탑 1층",
+  "returnCharge": 3000,
+  "outboundShippingPlaceCode": 23775584,
+  "vendorUserId": "",
+  "requested": false,
+  "items": [
+   {
+    "itemName": "베이지 지퍼형 L",
+    "originalPrice": 9100,
+    "salePrice": 9100,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG3201832",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG3201832",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/c07e/ae28b237870ecdd8c302340c768c72016600fbf76097b5c198cc21d86380.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/71cf/29189106a1b7a93f0ec7a09f9e7f460b1ef36158b5e66c7f9576c92894db.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/50f6/351851029b8d1dd7d4590061a08a7dfc3b3a7d595fde2ceb98ab9e6aed16.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9d24/5c2c7f0f2d7bcb89672dd3a4a85ce58b79442ba4ac335b7564000aabc9be.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제품 소재",
+      "content": "폴리에스터"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "치수",
+      "content": "지퍼형 L(55-66), XL(66-77), 단추형 FREE, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "세탁방법 및 취급시 주의사항",
+      "content": "단독 손세탁 권장"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조연월",
+      "content": "상품 라벨 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지(지퍼형)"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "L"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/835a/da6fb5b15766302a54d0538ee1e931be02ac49e9bd5aa3cec660ab4a2f11.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9ef2/b82fcc6b6dd1eb0fffeaadc7a7a7d6bd419addeccadc0f602c54205b5b92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/753a/2be0c3c116c4b9b2a80c441d993bca474cc99f12e00815841086b194b9c1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2d69/10822893e27039ef1e780aae6703ee176b05abfa79ff18c7b142ee7cbd1b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a1f7/0b727d8be6be5c99ce2254377d6afd470ab55a702445e8513ce3ee81573e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b290/3349fa043f80cbc750135c411206d9ae069e8038a963a307aab5d1dd2f0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c9f/6e7b90eff822561cf61fa240b77ef8c5b80a533b4dbab6a7c52554ea6556.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/26ec/3dfe3918a0360d498fb3b95aeeebf314591e8c222f6ca90c20cd3e90fe17.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cb1a/db1b47e5babd96bbb098cfb78533fcb62bc5fbef2e14729daab8fbebaa23.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/08db/7f20d93804890d7aa096a4c5857d54b62a8ca77a7b9c191a2ef039ac8e2a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/82f7/40ef5afbeb6b037ce6ba3d41e7b832c9ecac784d2a0de3c0f168f02c0667.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/afba/887dfcd5ca25b04c28b4310d10caa797e242a05cf78cda383a8c22a502a7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fa50/9c85092db1e52d9152bf931dafdd262b3ebceb780700a7e39725a018e397.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/c8b6/aec1bbfc1534d0ac8cf5d28a1682469d4772927d32bc6551056e0d03dd64.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8844/6128f11b1b04ece0f57f90e78f25afb3ad81f1d0c1c8add22863068d55f3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4a47/a7047a00df9753e441504e257b59d2a207229c50397308ba145ef82ff492.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0154/16962440ff41f873487341f6cfd8b1840b1c71898610a6c3318b94db124b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/792c/fb1dc18329b353926032aeef86a05ba163f3413fe8618a01f635666e43de.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6b1d/f11e4db65b62968af7abe7e29557f13ea3e1dc8c075c7b795e5ca6bdec46.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0170/0859ae64511595812ecd2fc5331da854116b2c3565907a042f6f55b99d37.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/058f/167648cb6a287f1ec9b2f802e53360930a13151852064d20edc81d1e13c8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/339a/205328fab45868e573ea1508053fa9e78a07f91baa76dabc47713c2b9b0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06c7/dc2fbf3825000dc167bd9159059f0a6ba4b639f25aad39c6621e1af1717d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a785/f8172f14908cbfbbce84eafde3b112b80d8fd04c1f5f1a0332aba7a86e30.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9de6/39c491131df72656028ae6456fa4e32cb681a0f59c0f78f07d872c9eeece.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46a2/f305d6b33d2e5b15a834b82fd32792924919000821018e26c97d4992db70.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/845c/668877034838bbc72ef6cfb9e1a05a6bdc91436561e917d1d41837b43abf.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9c69/97e1f8b6195e1f6e12081163816b0a4209d0396d6f21077b2c6c3d1690a0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cbb9/c629071b7098cc10709a82fd39c0f7d89d3b0803f01fd89cd419c9493f2d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/442e/87921492d7116c03418ed78ce4f9d02557c0ab6e8efc41f9ae9698315482.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5169/92fb056f09318d3aa05dd9988ce1355252c9a7a6093a4385d90d0ac06f86.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5320/b4bf9775d1cb8e253c56e63c6371e035de8d6285882fd5c2295c3dd9bf4b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8358/05b11778528e0b740d3e19f9a8ff40a4d43f381b286aa4c9cc1f1784f70d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/103c/6c3cf5deb061d3d3c12d416aa9f9ecf7e9082ae3a0c6638786086ae176b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d2cd/ba8b89512cdac10bd4223545953b145e6349a173dcfe9221bbb145a4247c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/18e7/ef8050902162bf51b321aa7f3e3fd87b42d76b5fff0dfd782b24d3c479ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1d1d/55b8bb92b256f3ce22674c3405f594c052fbeb661690d4709392b0fbf3d3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 색상: 베이지 지퍼형 L(55-66) 어깨 37cm 가슴단면 50cm 총장 63cm, 지퍼형 XL(66-77) 어깨 39cm 가슴단면 52cm 총장 66cm, 단추형 FREE 어깨 38cm 가슴단면 50cm 총장 62cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "후리스조끼",
+     "플리스조끼",
+     "털조끼",
+     "보아털조끼",
+     "집업조끼",
+     "니트조끼코디",
+     "레이어드조끼",
+     "이너조끼",
+     "근무복조끼",
+     "엄마조끼",
+     "할머니조끼",
+     "김장조끼",
+     "엄마선물",
+     "부모님선물",
+     "캠핑조끼",
+     "촌캉스룩",
+     "데일리조끼",
+     "홈웨어조끼",
+     "보온조끼",
+     "학생조끼"
+    ]
+   },
+   {
+    "itemName": "베이지 지퍼형 XL",
+    "originalPrice": 9100,
+    "salePrice": 9100,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG3201832",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG3201832",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/c07e/ae28b237870ecdd8c302340c768c72016600fbf76097b5c198cc21d86380.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/71cf/29189106a1b7a93f0ec7a09f9e7f460b1ef36158b5e66c7f9576c92894db.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/50f6/351851029b8d1dd7d4590061a08a7dfc3b3a7d595fde2ceb98ab9e6aed16.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9d24/5c2c7f0f2d7bcb89672dd3a4a85ce58b79442ba4ac335b7564000aabc9be.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제품 소재",
+      "content": "폴리에스터"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "치수",
+      "content": "지퍼형 L(55-66), XL(66-77), 단추형 FREE, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "세탁방법 및 취급시 주의사항",
+      "content": "단독 손세탁 권장"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조연월",
+      "content": "상품 라벨 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지(지퍼형)"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "XL"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/835a/da6fb5b15766302a54d0538ee1e931be02ac49e9bd5aa3cec660ab4a2f11.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9ef2/b82fcc6b6dd1eb0fffeaadc7a7a7d6bd419addeccadc0f602c54205b5b92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/753a/2be0c3c116c4b9b2a80c441d993bca474cc99f12e00815841086b194b9c1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2d69/10822893e27039ef1e780aae6703ee176b05abfa79ff18c7b142ee7cbd1b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a1f7/0b727d8be6be5c99ce2254377d6afd470ab55a702445e8513ce3ee81573e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b290/3349fa043f80cbc750135c411206d9ae069e8038a963a307aab5d1dd2f0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c9f/6e7b90eff822561cf61fa240b77ef8c5b80a533b4dbab6a7c52554ea6556.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/26ec/3dfe3918a0360d498fb3b95aeeebf314591e8c222f6ca90c20cd3e90fe17.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cb1a/db1b47e5babd96bbb098cfb78533fcb62bc5fbef2e14729daab8fbebaa23.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/08db/7f20d93804890d7aa096a4c5857d54b62a8ca77a7b9c191a2ef039ac8e2a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/82f7/40ef5afbeb6b037ce6ba3d41e7b832c9ecac784d2a0de3c0f168f02c0667.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/afba/887dfcd5ca25b04c28b4310d10caa797e242a05cf78cda383a8c22a502a7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fa50/9c85092db1e52d9152bf931dafdd262b3ebceb780700a7e39725a018e397.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/c8b6/aec1bbfc1534d0ac8cf5d28a1682469d4772927d32bc6551056e0d03dd64.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8844/6128f11b1b04ece0f57f90e78f25afb3ad81f1d0c1c8add22863068d55f3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4a47/a7047a00df9753e441504e257b59d2a207229c50397308ba145ef82ff492.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0154/16962440ff41f873487341f6cfd8b1840b1c71898610a6c3318b94db124b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/792c/fb1dc18329b353926032aeef86a05ba163f3413fe8618a01f635666e43de.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6b1d/f11e4db65b62968af7abe7e29557f13ea3e1dc8c075c7b795e5ca6bdec46.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0170/0859ae64511595812ecd2fc5331da854116b2c3565907a042f6f55b99d37.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/058f/167648cb6a287f1ec9b2f802e53360930a13151852064d20edc81d1e13c8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/339a/205328fab45868e573ea1508053fa9e78a07f91baa76dabc47713c2b9b0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06c7/dc2fbf3825000dc167bd9159059f0a6ba4b639f25aad39c6621e1af1717d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a785/f8172f14908cbfbbce84eafde3b112b80d8fd04c1f5f1a0332aba7a86e30.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9de6/39c491131df72656028ae6456fa4e32cb681a0f59c0f78f07d872c9eeece.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46a2/f305d6b33d2e5b15a834b82fd32792924919000821018e26c97d4992db70.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/845c/668877034838bbc72ef6cfb9e1a05a6bdc91436561e917d1d41837b43abf.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9c69/97e1f8b6195e1f6e12081163816b0a4209d0396d6f21077b2c6c3d1690a0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cbb9/c629071b7098cc10709a82fd39c0f7d89d3b0803f01fd89cd419c9493f2d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/442e/87921492d7116c03418ed78ce4f9d02557c0ab6e8efc41f9ae9698315482.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5169/92fb056f09318d3aa05dd9988ce1355252c9a7a6093a4385d90d0ac06f86.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5320/b4bf9775d1cb8e253c56e63c6371e035de8d6285882fd5c2295c3dd9bf4b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8358/05b11778528e0b740d3e19f9a8ff40a4d43f381b286aa4c9cc1f1784f70d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/103c/6c3cf5deb061d3d3c12d416aa9f9ecf7e9082ae3a0c6638786086ae176b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d2cd/ba8b89512cdac10bd4223545953b145e6349a173dcfe9221bbb145a4247c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/18e7/ef8050902162bf51b321aa7f3e3fd87b42d76b5fff0dfd782b24d3c479ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1d1d/55b8bb92b256f3ce22674c3405f594c052fbeb661690d4709392b0fbf3d3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 색상: 베이지 지퍼형 L(55-66) 어깨 37cm 가슴단면 50cm 총장 63cm, 지퍼형 XL(66-77) 어깨 39cm 가슴단면 52cm 총장 66cm, 단추형 FREE 어깨 38cm 가슴단면 50cm 총장 62cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "후리스조끼",
+     "플리스조끼",
+     "털조끼",
+     "보아털조끼",
+     "집업조끼",
+     "니트조끼코디",
+     "레이어드조끼",
+     "이너조끼",
+     "근무복조끼",
+     "엄마조끼",
+     "할머니조끼",
+     "김장조끼",
+     "엄마선물",
+     "부모님선물",
+     "캠핑조끼",
+     "촌캉스룩",
+     "데일리조끼",
+     "홈웨어조끼",
+     "보온조끼",
+     "학생조끼"
+    ]
+   },
+   {
+    "itemName": "베이지 단추형 FREE",
+    "originalPrice": 9100,
+    "salePrice": 9100,
+    "maximumBuyCount": 999,
+    "maximumBuyForPerson": 0,
+    "maximumBuyForPersonPeriod": 1,
+    "outboundShippingTimeDay": 2,
+    "unitCount": 1,
+    "adultOnly": "EVERYONE",
+    "taxType": "TAX",
+    "parallelImported": "NOT_PARALLEL_IMPORTED",
+    "overseasPurchased": "NOT_OVERSEAS_PURCHASED",
+    "pccNeeded": false,
+    "externalVendorSku": "DG3201832",
+    "emptyBarcode": true,
+    "emptyBarcodeReason": "상품확인불가_바코드없음사유",
+    "barcode": "",
+    "modelNo": "DG3201832",
+    "offerCondition": "NEW",
+    "offerDescription": "",
+    "images": [
+     {
+      "imageOrder": 0,
+      "imageType": "REPRESENTATION",
+      "vendorPath": "vendor_inventory/01bb/c34ba5d22b90a30975506941119389116e1431ff36ceab445fc3bd90284d.jpg"
+     },
+     {
+      "imageOrder": 1,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/71cf/29189106a1b7a93f0ec7a09f9e7f460b1ef36158b5e66c7f9576c92894db.jpg"
+     },
+     {
+      "imageOrder": 2,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/50f6/351851029b8d1dd7d4590061a08a7dfc3b3a7d595fde2ceb98ab9e6aed16.jpg"
+     },
+     {
+      "imageOrder": 3,
+      "imageType": "DETAIL",
+      "vendorPath": "vendor_inventory/9d24/5c2c7f0f2d7bcb89672dd3a4a85ce58b79442ba4ac335b7564000aabc9be.jpg"
+     }
+    ],
+    "notices": [
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제품 소재",
+      "content": "폴리에스터"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "색상",
+      "content": "베이지"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "치수",
+      "content": "지퍼형 L(55-66), XL(66-77), 단추형 FREE, 상세페이지 사이즈표 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조자(수입자)",
+      "content": "(주)몽돌"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조국",
+      "content": "중국"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "세탁방법 및 취급시 주의사항",
+      "content": "단독 손세탁 권장"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "제조연월",
+      "content": "상품 라벨 참조"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "품질보증기준",
+      "content": "관련 법 및 소비자분쟁해결기준에 따름"
+     },
+     {
+      "noticeCategoryName": "의류",
+      "noticeCategoryDetailName": "A/S 책임자와 전화번호",
+      "content": "070-4571-8389"
+     }
+    ],
+    "attributes": [
+     {
+      "attributeTypeName": "색상",
+      "attributeValueName": "베이지(단추형)"
+     },
+     {
+      "attributeTypeName": "패션의류/잡화 사이즈",
+      "attributeValueName": "FREE"
+     },
+     {
+      "attributeTypeName": "패션 의류/잡화 색상계열",
+      "attributeValueName": "",
+      "exposed": "NONE"
+     }
+    ],
+    "contents": [
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/835a/da6fb5b15766302a54d0538ee1e931be02ac49e9bd5aa3cec660ab4a2f11.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9ef2/b82fcc6b6dd1eb0fffeaadc7a7a7d6bd419addeccadc0f602c54205b5b92.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/753a/2be0c3c116c4b9b2a80c441d993bca474cc99f12e00815841086b194b9c1.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/2d69/10822893e27039ef1e780aae6703ee176b05abfa79ff18c7b142ee7cbd1b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a1f7/0b727d8be6be5c99ce2254377d6afd470ab55a702445e8513ce3ee81573e.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/b290/3349fa043f80cbc750135c411206d9ae069e8038a963a307aab5d1dd2f0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4c9f/6e7b90eff822561cf61fa240b77ef8c5b80a533b4dbab6a7c52554ea6556.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/26ec/3dfe3918a0360d498fb3b95aeeebf314591e8c222f6ca90c20cd3e90fe17.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cb1a/db1b47e5babd96bbb098cfb78533fcb62bc5fbef2e14729daab8fbebaa23.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/08db/7f20d93804890d7aa096a4c5857d54b62a8ca77a7b9c191a2ef039ac8e2a.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/82f7/40ef5afbeb6b037ce6ba3d41e7b832c9ecac784d2a0de3c0f168f02c0667.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/afba/887dfcd5ca25b04c28b4310d10caa797e242a05cf78cda383a8c22a502a7.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/fa50/9c85092db1e52d9152bf931dafdd262b3ebceb780700a7e39725a018e397.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/c8b6/aec1bbfc1534d0ac8cf5d28a1682469d4772927d32bc6551056e0d03dd64.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8844/6128f11b1b04ece0f57f90e78f25afb3ad81f1d0c1c8add22863068d55f3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/4a47/a7047a00df9753e441504e257b59d2a207229c50397308ba145ef82ff492.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0154/16962440ff41f873487341f6cfd8b1840b1c71898610a6c3318b94db124b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/792c/fb1dc18329b353926032aeef86a05ba163f3413fe8618a01f635666e43de.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/6b1d/f11e4db65b62968af7abe7e29557f13ea3e1dc8c075c7b795e5ca6bdec46.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/0170/0859ae64511595812ecd2fc5331da854116b2c3565907a042f6f55b99d37.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/058f/167648cb6a287f1ec9b2f802e53360930a13151852064d20edc81d1e13c8.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/339a/205328fab45868e573ea1508053fa9e78a07f91baa76dabc47713c2b9b0b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/06c7/dc2fbf3825000dc167bd9159059f0a6ba4b639f25aad39c6621e1af1717d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/a785/f8172f14908cbfbbce84eafde3b112b80d8fd04c1f5f1a0332aba7a86e30.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9de6/39c491131df72656028ae6456fa4e32cb681a0f59c0f78f07d872c9eeece.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/46a2/f305d6b33d2e5b15a834b82fd32792924919000821018e26c97d4992db70.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/845c/668877034838bbc72ef6cfb9e1a05a6bdc91436561e917d1d41837b43abf.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/9c69/97e1f8b6195e1f6e12081163816b0a4209d0396d6f21077b2c6c3d1690a0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/cbb9/c629071b7098cc10709a82fd39c0f7d89d3b0803f01fd89cd419c9493f2d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/442e/87921492d7116c03418ed78ce4f9d02557c0ab6e8efc41f9ae9698315482.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5169/92fb056f09318d3aa05dd9988ce1355252c9a7a6093a4385d90d0ac06f86.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/5320/b4bf9775d1cb8e253c56e63c6371e035de8d6285882fd5c2295c3dd9bf4b.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/8358/05b11778528e0b740d3e19f9a8ff40a4d43f381b286aa4c9cc1f1784f70d.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/103c/6c3cf5deb061d3d3c12d416aa9f9ecf7e9082ae3a0c6638786086ae176b0.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/d2cd/ba8b89512cdac10bd4223545953b145e6349a173dcfe9221bbb145a4247c.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/18e7/ef8050902162bf51b321aa7f3e3fd87b42d76b5fff0dfd782b24d3c479ac.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "IMAGE_NO_SPACE",
+      "contentDetails": [
+       {
+        "content": "vendor_inventory/1d1d/55b8bb92b256f3ce22674c3405f594c052fbeb661690d4709392b0fbf3d3.jpg",
+        "detailType": "IMAGE"
+       }
+      ]
+     },
+     {
+      "contentsType": "TEXT",
+      "contentDetails": [
+       {
+        "content": "상품 정보 구성: 조끼 1벌(선택한 옵션) 색상: 베이지 지퍼형 L(55-66) 어깨 37cm 가슴단면 50cm 총장 63cm, 지퍼형 XL(66-77) 어깨 39cm 가슴단면 52cm 총장 66cm, 단추형 FREE 어깨 38cm 가슴단면 50cm 총장 62cm 소재: 폴리에스터 제조국: 중국",
+        "detailType": "TEXT"
+       }
+      ]
+     }
+    ],
+    "certifications": [
+     {
+      "certificationType": "NOT_REQUIRED",
+      "certificationCode": ""
+     }
+    ],
+    "searchTags": [
+     "후리스조끼",
+     "플리스조끼",
+     "털조끼",
+     "보아털조끼",
+     "집업조끼",
+     "니트조끼코디",
+     "레이어드조끼",
+     "이너조끼",
+     "근무복조끼",
+     "엄마조끼",
+     "할머니조끼",
+     "김장조끼",
+     "엄마선물",
+     "부모님선물",
+     "캠핑조끼",
+     "촌캉스룩",
+     "데일리조끼",
+     "홈웨어조끼",
+     "보온조끼",
+     "학생조끼"
+    ]
+   }
+  ],
+  "requiredDocuments": [],
+  "extraInfoMessage": "",
+  "manufacture": "(주)몽돌"
  }
 ]

@@ -11,6 +11,10 @@ G={
  opts=[(f'{c} FREE',{'색상':c,'패션의류/잡화 사이즈':'FREE'},f'opt_{c}',9500) for c in ('블랙','베이지','카키','네이비')],x=['x1','x2','x3'],
  txt='구성: 모자 1개(선택한 색상) 머리둘레: 58cm 전체 길이: 35cm 앞챙 높이: 17cm 소재: 폴리에스터 제조국: 중국',
  tags=t('귀도리모자,귀마개모자,트래퍼햇,에스키모모자,양털모자,스키장모자,눈썰매장모자,캠핑모자,낚시모자,등산모자,겨울모자,남자겨울모자,여자겨울모자,커플모자,보온모자,파일럿모자,출퇴근모자,산책모자,겨울선물,바람막이모자')),
+'DG3201832':dict(name='여성 뽀글이 조끼 지퍼 단추 양털 베스트 겨울 방한 실내 사무실',gen='여성 뽀글이 양털 조끼',cat=69198,mk='(주)몽돌',mat='폴리에스터',size='지퍼형 L(55-66), XL(66-77), 단추형 FREE, 상세페이지 사이즈표 참조',col='베이지',nomain=1,
+ opts=[('베이지 지퍼형 L',{'색상':'베이지(지퍼형)','패션의류/잡화 사이즈':'L'},'opt_지퍼',9100),('베이지 지퍼형 XL',{'색상':'베이지(지퍼형)','패션의류/잡화 사이즈':'XL'},'opt_지퍼',9100),('베이지 단추형 FREE',{'색상':'베이지(단추형)','패션의류/잡화 사이즈':'FREE'},'opt_단추',9100)],x=['x1','x2','x3'],
+ txt='구성: 조끼 1벌(선택한 옵션) 색상: 베이지 지퍼형 L(55-66) 어깨 37cm 가슴단면 50cm 총장 63cm, 지퍼형 XL(66-77) 어깨 39cm 가슴단면 52cm 총장 66cm, 단추형 FREE 어깨 38cm 가슴단면 50cm 총장 62cm 소재: 폴리에스터 제조국: 중국',
+ tags=t('후리스조끼,플리스조끼,털조끼,보아털조끼,집업조끼,니트조끼코디,레이어드조끼,이너조끼,근무복조끼,엄마조끼,할머니조끼,김장조끼,엄마선물,부모님선물,캠핑조끼,촌캉스룩,데일리조끼,홈웨어조끼,보온조끼,학생조끼')),
 }
 out=[]
 for c,g in G.items():
@@ -22,7 +26,7 @@ for c,g in G.items():
     items=[]
     for n,at,op,pr,*cc in g['opts']:
         sku=cc[0] if cc else c; un=cc[1] if len(cc)>1 else 1
-        im=[p[op+'.jpg' if op else 'main.jpg']]+([p['main.jpg']] if op else [])+[p[x+'.jpg'] for x in g['x']]
+        im=[p[op+'.jpg' if op else 'main.jpg']]+([p['main.jpg']] if op and not g.get('nomain') else [])+[p[x+'.jpg'] for x in g['x']]
         items.append(dict(itemName=n,originalPrice=pr,salePrice=pr,maximumBuyCount=999,maximumBuyForPerson=0,maximumBuyForPersonPeriod=1,outboundShippingTimeDay=2,unitCount=un,
          adultOnly='EVERYONE',taxType='TAX',parallelImported='NOT_PARALLEL_IMPORTED',overseasPurchased='NOT_OVERSEAS_PURCHASED',pccNeeded=False,externalVendorSku=sku,emptyBarcode=True,emptyBarcodeReason='상품확인불가_바코드없음사유',barcode='',modelNo=sku,offerCondition='NEW',offerDescription='',
          images=[dict(imageOrder=i,imageType='DETAIL' if i else 'REPRESENTATION',vendorPath=q) for i,q in enumerate(im)],
